@@ -569,7 +569,6 @@ For research and debugging:
 - [DMRGateway](https://github.com/g4klx/DMRGateway) `[2026-11]` - Multi-network DMR gateway for the MMDVM, by G4KLX.
 - [DMRHub](https://github.com/USA-RedDragon/DMRHub) `[2026-12]` - DMR network server with web frontend, authentication, private and group calls, and a parrot. Go.
 - [HBlink4](https://github.com/n0mjs710/HBlink4) `[2026-11]` - Next-generation MMDVM/DMR HomeBrew protocol server from N0MJS.
-- ⚠️ [~~FSP.DMRCrack~~](https://github.com/FSP-Labs/FSP.DMRCrack) `[2026-10]` - GPU-accelerated ARC4 40-bit key recovery for DMR Enhanced Privacy (CUDA and ROCm).
 - [sdrtrunk](https://github.com/DSheirer/sdrtrunk) `[2026-11]` - Cross-platform Java application to decode, monitor, record and stream trunked radio protocols (P25, DMR, NXDN, LTR, MPT-1327) with SDR.
 - [XeraX SDR](https://github.com/ElXavi07/XeraX-SDR) `[2026-09]` - Android SDR receiver and scanner with DMR, NXDN and P25 voice decoding.
 - [proxdmr](https://github.com/owlze/proxdmr) `[2026-11]` - Client-server DMR terminal for amateur radio networks: BrandMeister, TGIF, FreeDMR, DMR+ and XLX.
