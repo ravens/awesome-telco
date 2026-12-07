@@ -378,6 +378,7 @@ For research and debugging:
 - [netmonster-core](https://github.com/mroczis/netmonster-core) `[2026-11]` - Android library over the Telephony SDK that validates RIL cell data and backports NR and signal fields to older releases.
 - [SignalScope](https://github.com/lwh0630/SignalScope) `[2026-11]` - Android inspector for SIM, LTE, 5G, Wi-Fi and GNSS data: serving-cell details and latency tests.
 - [5G-Proxy-Pro](https://github.com/tokyoxpa3/5G-Proxy-Pro) `[2026-11]` - Android app that locks the phone to the cellular network and shares it as a SOCKS5 proxy.
+- [hicelltek-5g-lte-wireshark-traces](https://github.com/tsebai/hicelltek-5g-lte-wireshark-traces) `[2026-12]` - 5G NR SA and 4G LTE RRC/NAS air-interface PCAPNG sample captures (Wireshark EXPORTED_PDU DLT 252) with a Python CLI frame inspector and Wireshark display filters.
 
 ## Radio Access Network
 
