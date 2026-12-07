@@ -1245,7 +1245,6 @@ For research and debugging:
 - [openDECTcell](https://github.com/openDECTcell/opendectcell) `[2026-11]` - Open DECT base station for FRITZ!Box routers on OpenWrt: registers DECT handsets and bridges them to a SIP account.
 - [corasip](https://github.com/anfecoraca/corasip) `[2026-11]` - SIP softphone for Linux built on Qt 6 and PJSIP, with TLS and SRTP.
 - [NovaDialer](https://github.com/noizemind/NovaDialer) `[2026-12]` - Android dialer that places calls over the SIM (GSM/VoLTE) or a SIP VoIP account.
-- [dograh](https://github.com/dograh-hq/dograh) `[2026-12]` - Self-hosted voice AI agent platform with telephony integration for inbound and outbound calls.
 ### SS7
 
 - [Restcomm SS7](https://github.com/restcomm/jss7) `[2024-06]` - Open Source Java SS7 stack that allows Java apps to communicate with legacy SS7 communications equipment.
@@ -2228,7 +2227,6 @@ See also: [specpilot](#learning-resources) (AI-powered 3GPP spec assistant), [3g
 - [bluebox](https://github.com/jesusprubio/bluebox) `[2026-12]` - Collection of exploits for VoIP products.
 - [IMSIsting](https://github.com/yslxotwod/IMSIsting) `[2026-11]` - GTK4 cellular security toolkit for Linux built on Osmocom, covering GSM, UMTS, LTE and NR modules.
 - [SIP2Shell](https://github.com/DeathShotXD/SIP2Shell) `[2026-11]` - Exploit, scanner and vulnerable/patched Docker lab for a FreeSWITCH remote command execution through a SIP MESSAGE.
-- [IMSIcatcher](https://github.com/28Zaaky/IMSIcatcher) `[2026-12]` - Research IMSI catcher platform: a rogue GSM cell that intercepts SMS and injects messages. Legal use only in a shielded lab.
 
 ### IMSI Catcher Detection
 
