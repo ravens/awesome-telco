@@ -187,7 +187,8 @@ For research and debugging:
 - [osmo-ras](https://gitea.osmocom.org/osmocom/osmo-ras) - Osmocom Remote Administration Server for RAM-over-HTTP (GlobalPlatform SCP-81): OTA management of SIM/eUICC applets over HTTPS. Hosted on **Osmocom Gitea**.
 - [scraw](https://github.com/tomasz-lisowski/scraw) `[2026-02]` - Cross-platform library that sends raw T=0 or T=1 APDUs to smart cards.
 - [scsisim](https://github.com/ccoff/scsisim) `[2025-12]` - User-space Linux driver for USB SIM card readers that use SCSI.
-- [wwan-go](https://github.com/damonto/wwan-go) `[2026-11]` - Go library for UICC, USIM and ISIM access through modems and readers.
+- [wwan-go](https://github.com/damonto/wwan-go) `[2026-12]` - Go library for UICC, USIM and ISIM access through modems and readers.
+- [Multi-IMSI Home Switcher](https://github.com/billzai/multi-imsi-home-switcher) `[2026-12]` - Diagnostic and recovery tool that switches Multi-IMSI roaming SIM and eSIM cards back to their home IMSI over PC/SC using standard 3GPP USAT/STK APDUs.
 
 ### eSIM / eUICC
 
@@ -252,7 +253,7 @@ For research and debugging:
 - [Remoble](https://github.com/Alumnae/remoble) `[2026-11]` - Android and iOS BLE-to-HTTP bridge that exposes a Bluetooth eUICC reader through the RemoCard v2 API for remote eUICC management from NekokoLPA2.
 - [HyperOS4-ESTKme-eSIM-LPA](https://github.com/jabe1122/HyperOS4-ESTKme-eSIM-LPA) `[2026-11]` - Xiaomi HyperOS 4 module for removable ESTKme eSIM cards: OMAPI SIM2 bridge and integration with the system LPA.
 - [eSIM-Matrix](https://github.com/hg552/eSIM-Matrix) `[2026-11]` - Remote eSIM profile switching from a spare Android phone: baseband roaming watchdog, profile download and SMS/OTP forwarding gateway.
-- [esp32-euicc](https://github.com/cyyself/esp32-euicc) `[2026-11]` - Firmware that turns an ESP32-S3 into a consumer eUICC (SGP.22) wired to the SIM contacts of a phone or modem. Ships the public SGP.26 test certificates, so it works with test SM-DP+ servers such as osmo-smdpp.
+- [esp32-euicc](https://github.com/cyyself/esp32-euicc) `[2026-12]` - Firmware that turns an ESP32-S3 into a consumer eUICC (SGP.22) wired to the SIM contacts of a phone or modem. Ships the public SGP.26 test certificates, so it works with test SM-DP+ servers such as osmo-smdpp.
 
 ### SIM Emulation & Virtualization
 
@@ -275,8 +276,8 @@ For research and debugging:
 - [aram-cardlet](https://github.com/cheeriotb/aram-cardlet) `[2018-12]` - Sample Java Card ARA-M applet for the Android Secure Element CTS, useful for carrier-privilege experimentation on SIMs.
 - [App ARA-M Calculator](https://github.com/EsimMoe/AppARA-MCalculator) `[2023-12]` - Helper to compute the App ARA-M hash needed for Android carrier-privilege rules and SE access entries.
 - [IMS-DC SDK (5G New Calling)](https://github.com/GSMATerminals/IMS-DC-SDK-Open-Source) `[2026-12]` - GSMA-published 5G New Calling Terminal SDK. Adds an IMS Data Channel on top of IMS audio/video and exposes AIDL interfaces for building data-channel apps (file sharing, doodle, customer service line). From China Telecom Research Institute via GSMA Terminals.
-- [Pixel IMS (pixel-volte-patch)](https://github.com/kyujin-cho/pixel-volte-patch) `[2026-11]` - Rootless replacement for the Tensor Pixel VoLTE/IMS patch. Related Pixel IMS tooling: [Carrier IMS / TurboIMS](https://github.com/ryfineZ/carrier-ims-for-pixel) `[2026-02]`, [TurboIMS config tool](https://github.com/Turbo1123/TurboIMS) `[2025-10]`, [ImsForPixel](https://github.com/svenuks/ImsForPixel) `[2026-06]` (rootless VoLTE/VoNR/VoWiFi, no Shizuku), [Pixel 5G/VoLTE enabler](https://github.com/WZL203/Pixel-turn-on-5G-Volte-and-automatically-register-with-IMS) `[2025-10]`, [PixelIMS](https://github.com/VinujaHerath/PixelIMS) `[2026-05]` (for carriers without official Pixel support), [Pixel-IMS-5G](https://github.com/barrylk/Pixel-IMS-5G) `[2026-08]` (Shizuku-powered 5G/VoLTE/VoNR enabler with Tensor radio diagnostics).
-- [phhims-volte-o2](https://github.com/Silvertax/phhims-volte-o2) `[2026-11]` - KernelSU/Magisk module for VoLTE and SMS over IMS on the Snapdragon Galaxy S20 FE, with the open-source PhhIms stack.
+- [Pixel IMS (pixel-volte-patch)](https://github.com/kyujin-cho/pixel-volte-patch) `[2026-12]` - Rootless replacement for the Tensor Pixel VoLTE/IMS patch. Related Pixel IMS tooling: [Carrier IMS / TurboIMS](https://github.com/ryfineZ/carrier-ims-for-pixel) `[2026-02]`, [TurboIMS config tool](https://github.com/Turbo1123/TurboIMS) `[2025-10]`, [ImsForPixel](https://github.com/svenuks/ImsForPixel) `[2026-06]` (rootless VoLTE/VoNR/VoWiFi, no Shizuku), [Pixel 5G/VoLTE enabler](https://github.com/WZL203/Pixel-turn-on-5G-Volte-and-automatically-register-with-IMS) `[2025-10]`, [PixelIMS](https://github.com/VinujaHerath/PixelIMS) `[2026-05]` (for carriers without official Pixel support), [Pixel-IMS-5G](https://github.com/barrylk/Pixel-IMS-5G) `[2026-08]` (Shizuku-powered 5G/VoLTE/VoNR enabler with Tensor radio diagnostics).
+- [phhims-volte-o2](https://github.com/Silvertax/phhims-volte-o2) `[2026-12]` - KernelSU/Magisk module for VoLTE and SMS over IMS on the Snapdragon Galaxy S20 FE, with the open-source PhhIms stack.
 - [Samsung-IMS-Patcher](https://github.com/rezaf28/Samsung-IMS-Patcher) `[2025-09]` - LSPosed module to unlock Samsung-restricted carrier features on rooted Galaxy devices (VoWiFi, VoLTE, ViLTE, RCS, SMS over IP).
 - [VoHive](https://github.com/1239t/vohive) `[2026-07]` - Management and proxy platform for Qualcomm 4G/LTE/5G modules: VoWiFi/IMS calling, SMS send/receive, and eSIM management (Chinese). Docker images: [vohive-docker](https://github.com/dannyge/vohive-docker).
 - [mdd-sim-gateway](https://github.com/MddIdd/mdd-sim-gateway) `[2026-12]` - Self-hosted SIM/eSIM gateway for VoWiFi calling, SMS, cellular data and isolated regional egress.
@@ -300,8 +301,10 @@ For research and debugging:
 - [bb10-volte (bb10root)](https://github.com/bb10root/bb10-volte) `[2026-11]` - VoLTE support add-on for BlackBerry 10 devices.
 - [TideCard](https://github.com/DustinYe/TideCard-Android) `[2026-10]` - Android tool that changes the SIM region configuration without root, through wireless debugging.
 - [VoWiFiX](https://github.com/iniwex5/VoWiFiX) `[2026-12]` - Native-baseband VoWiFi and international roaming enhancements for Qualcomm phones, as a KernelSU/Magisk/LSPosed module (Chinese).
-- [vowifi-ims](https://github.com/jiang551518/vowifi-ims) `[2026-11]` - Software VoWiFi (IKEv2/EAP-AKA and IMS) that registers as the Android IMS service for native calls and SMS. KernelSU/Magisk module with a WebUI (Chinese).
+- [vowifi-ims](https://github.com/jiang551518/vowifi-ims) `[2026-12]` - Software VoWiFi (IKEv2/EAP-AKA and IMS) that registers as the Android IMS service for native calls and SMS. KernelSU/Magisk module with a WebUI (Chinese).
 - [SamsungRegionOverride](https://github.com/RitelDevs/SamsungRegionOverride) `[2026-12]` - Temporarily changes the SIM region that Android reports to Samsung and other region-locked apps. Uses Shizuku, no root.
+- [Trrn](https://github.com/UserJoo9/Trrn) `[2026-12]` - Turns a SIM-holding Android phone into a home cellular gateway, relaying two-way voice calls (CallKit), dual-SIM controls and SMS over Wi-Fi.
+- [OpenU60](https://github.com/Yakultt-t/openu60) `[2026-12]` - Router agent and UI for the ZTE U60 Pro (MU5250) 5G pocket router that bridges the SIM card's SMS, MMS and VoLTE calls over Wi-Fi.
 
 
 ## User Equipment
@@ -315,7 +318,7 @@ For research and debugging:
 - [ril](https://github.com/hamsadev/ril) `[2026-12]` - C library for interfacing with Quectel cellular modules: AT command handling, SMS, TCP/IP, GNSS.
 - [koppar-lte-modem](https://github.com/Koppar-AI/koppar-lte-modem) `[2026-11]` - Open-hardware KiCad board for LTE data, SMS and voice over USB-C, with call audio on USB.
 - [huawei-lte-api](https://github.com/Salamek/huawei-lte-api) `[2026-11]` - Python API for Huawei LTE modems and routers.
-- [cake-autorate](https://github.com/lynxthecat/cake-autorate) `[2026-11]` - Adjusts CAKE shaper bandwidth to cut latency and jitter on variable-rate 4G, 5G and Starlink links.
+- [cake-autorate](https://github.com/lynxthecat/cake-autorate) `[2026-12]` - Adjusts CAKE shaper bandwidth to cut latency and jitter on variable-rate 4G, 5G and Starlink links.
 - [MU300-Linux](https://github.com/dikeckaan/mu300-linux) `[2026-12]` - Linux (Ubuntu or OpenWrt) next to Android on the ZTE F50, MU300 and U30 Air 5G hotspots (Unisoc T760): installer, vendor kernel and mainline kernel.
 - [s21-modem](https://github.com/PhialsBasement/s21-modem) `[2026-12]` - Native modem stack for the Galaxy S21 Ultra on postmarketOS: boots the Shannon modem, runs VoLTE (IMS) itself and exposes the modem through ModemManager.
 
@@ -374,11 +377,12 @@ For research and debugging:
 - [aristoteles](https://github.com/seemoo-lab/aristoteles) `[2026-09]` - Wireshark dissector for the Apple Remote Invocation (ARI) protocol between Intel basebands and the iOS CommCenter.
 - [quectel-5g-tools](https://github.com/vjt/quectel-5g-tools) `[2026-12]` - Parser and monitor for cell information from Quectel 5G modems.
 - [QcomBaseband](https://github.com/UniXNU/QcomBaseband) `[2026-11]` - Qualcomm baseband bridge and SC7180 IPA data path for XNU.
-- [bunnylock](https://github.com/btsearch/bunnylock) `[2026-11]` - Android app for LTE and 5G band, RAT and cell locking without root, through Shizuku.
+- [bunnylock](https://github.com/btsearch/bunnylock) `[2026-12]` - Android app for LTE and 5G band, RAT and cell locking without root, through Shizuku.
 - [GhostMode](https://github.com/Foxlape/GhostMode) `[2026-12]` - Android app that makes the phone unreachable for incoming calls while LTE and 5G data keep working. Uses Shizuku or root.
 - [netmonster-core](https://github.com/mroczis/netmonster-core) `[2026-11]` - Android library over the Telephony SDK that validates RIL cell data and backports NR and signal fields to older releases.
 - [SignalScope](https://github.com/lwh0630/SignalScope) `[2026-11]` - Android inspector for SIM, LTE, 5G, Wi-Fi and GNSS data: serving-cell details and latency tests.
 - [5G-Proxy-Pro](https://github.com/tokyoxpa3/5G-Proxy-Pro) `[2026-12]` - Android app that locks the phone to the cellular network and shares it as a SOCKS5 proxy.
+- [HaxaWave](https://github.com/HaxaWave/haxawave) `[2026-11]` - Runs custom code on a Qualcomm phone modem's Hexagon DSP; first application turns a Qualcomm MSM8916 handset into a receive-only SDR up to 14.8 MS/s.
 
 ## Radio Access Network
 
@@ -404,10 +408,11 @@ For research and debugging:
 - [AdapShare-An-RL-Based-Dynamic-Spectrum-Sharing-Solution-for-O-RAN](https://github.com/usnistgov/AdapShare-An-RL-Based-Dynamic-Spectrum-Sharing-Solution-for-O-RAN)
 - [ns-o-ran-grafana](https://github.com/wineslab/ns-o-ran-grafana)
 - [oran-ntn](https://github.com/Muhammaduazir69/oran-ntn) `[2026-12]` - ns-3 Space O-RAN module: E2 and A1 control loops for non-terrestrial networks with on-board, gateway and cloud RIC placements, xApps and RL hooks.
-- [oran-sim-ce](https://github.com/Keysight/oran-sim-ce) `[2026-06]` - Cloud-edition O-RAN simulator for E2 and O1 network function interfaces. From Keysight.
+- [oran-sim-ce](https://github.com/Keysight/oran-sim-ce) `[2026-12]` - Cloud-edition O-RAN simulator for E2 and O1 network function interfaces. From Keysight.
 - [FlexRIC-SQLite-database](https://github.com/rediramli/FlexRIC-SQLite-database) `[2025-10]` - Integration of FlexRIC with SQLite to record real-time E2 KPM metric indications for ML xApps.
 - [BubbleRAN xApp SDK](https://github.com/bubbleran/xapp_sdk) `[2026-12]` - xApp SDK and samples for the BubbleRAN near-RT RIC.
 - Additional o-ran-sc sub-projects: [o-du-phy](https://github.com/o-ran-sc/o-du-phy), [nonrtric](https://github.com/o-ran-sc/nonrtric), [it-dep](https://github.com/o-ran-sc/it-dep), [ric-app-hw-go](https://github.com/o-ran-sc/ric-app-hw-go), [aiml-fw-aimlfw-dep](https://github.com/o-ran-sc/aiml-fw-aimlfw-dep), [oam](https://github.com/o-ran-sc/oam), [ric-app-hw](https://github.com/o-ran-sc/ric-app-hw), [aiml-fw-awmf-tm](https://github.com/o-ran-sc/aiml-fw-awmf-tm), [nonrtric-plt-a1policymanagementservice](https://github.com/o-ran-sc/nonrtric-plt-a1policymanagementservice), [nonrtric-plt-rappmanager](https://github.com/o-ran-sc/nonrtric-plt-rappmanager), [nonrtric-plt-ranpm](https://github.com/o-ran-sc/nonrtric-plt-ranpm), [nonrtric-plt-sme](https://github.com/o-ran-sc/nonrtric-plt-sme), [smo-o2](https://github.com/o-ran-sc/smo-o2), [pti-o2](https://github.com/o-ran-sc/pti-o2), [ric-plt-nodeb-rnib](https://github.com/o-ran-sc/ric-plt-nodeb-rnib), [aiml-fw-awmf-modelmgmtservice](https://github.com/o-ran-sc/aiml-fw-awmf-modelmgmtservice), [sim-e2-interface-data](https://github.com/o-ran-sc/sim-e2-interface-data), [it-test](https://github.com/o-ran-sc/it-test)
+- [5G-LENA O-RAN Interface (LORI)](https://gitlab.com/cttc-lena/lori) `[2026-12]` - ns-3 module from CTTC integrating the 5G-LENA NR simulator with an O-RAN Near-RT RIC over the E2 interface with KPM and RC service models. Hosted on **GitLab**.
 
 ### 5G
 
@@ -428,16 +433,16 @@ For research and debugging:
 - [HandoverLab](https://github.com/mjs19971997/handoverlab) `[2026-11]` - Python system-level simulator for 5G/6G handover research (A3, CHO, DAPS, LTM, NTN) with a bridge to ns-3 / 5G-LENA.
 - [SwapRAN](https://github.com/NUS-CIR/SwapRAN) `[2025-11]` - Artifact for the ACM MobiCom'25 paper "How to Update Your 5G vRAN". From NUS-CIR.
 - [RFSwift](https://github.com/PentHertz/RF-Swift) `[2026-12]` -  powerful multi-platform RF toolbox that deploys specialized radio tools in seconds on Linux, Windows, and macOS. Provdes telecom_4G_5GNSA_* family of telecoms tools.
-- [NVIDIA Aerial](https://github.com/NVIDIA/aerial-cuda-accelerated-ran) `[2026-11]` - SDK for building commercial-grade, AI-native, 3GPP and O-RAN compliant 5G/6G gNB software on NVIDIA GPU-accelerated platforms.
+- [NVIDIA Aerial](https://github.com/NVIDIA/aerial-cuda-accelerated-ran) `[2026-12]` - SDK for building commercial-grade, AI-native, 3GPP and O-RAN compliant 5G/6G gNB software on NVIDIA GPU-accelerated platforms.
 - [NVIDIA Aerial Framework](https://github.com/NVIDIA/aerial-framework) `[2025-12]` - Python toolchain for generating GPU-accelerated 5G/6G pipelines. MLIR-TensorRT compilation and real-time runtime. Companion to Aerial SDK.
 - [alsoran](https://github.com/nplrkn/alsoran) `[2025-06]` - 5G gNodeB Centralized Unit (gNB-CU) written in Rust. From the author of qcore.
-- [gnbsim (SD-Core)](https://github.com/omec-project/gnbsim) `[2026-11]` - gNB and UE simulator for testing 5G core networks, from the SD-Core/OMEC project.
+- [gnbsim (SD-Core)](https://github.com/omec-project/gnbsim) `[2026-12]` - gNB and UE simulator for testing 5G core networks, from the SD-Core/OMEC project.
 - [free-ran-ue](https://github.com/free-ran-ue/free-ran-ue) `[2026-12]` - Next-generation open-source 5G RAN/UE simulator for free5GC with web frontend, multi-UE and ULCL support. Written in Go.
 - [NIST O-RAN Testbed Automation](https://github.com/usnistgov/O-RAN-Testbed-Automation) `[2026-12]` - Turn-key automation for deploying 5G O-RAN testbeds. Supports Open5GS, OAI, free5GC, srsRAN, multiple UPFs and xApps. From NIST.
-- [ns-O-RAN-flexric](https://github.com/Orange-OpenSource/ns-O-RAN-flexric) `[2026-07]` - RAN simulator with E2 termination compliant with FlexRIC. Supports E2AP v1.01, KPM v3, RC v1.01. From Orange.
-- [ns3-oran](https://github.com/usnistgov/ns3-oran) `[2026-05]` - ns-3 module for modeling O-RAN-like behavior with Near-RT RIC, E2 reporting, and ML model support. From NIST.
+- [ns-O-RAN-flexric](https://github.com/Orange-OpenSource/ns-O-RAN-flexric) `[2026-12]` - RAN simulator with E2 termination compliant with FlexRIC. Supports E2AP v1.01, KPM v3, RC v1.01. From Orange.
+- [ns3-oran](https://github.com/usnistgov/ns3-oran) `[2026-12]` - ns-3 module for modeling O-RAN-like behavior with Near-RT RIC, E2 reporting, and ML model support. From NIST.
 - [sim-ns3-o-ran-e2](https://github.com/o-ran-sc/sim-ns3-o-ran-e2) `[2026-10]` - ns-3 module with O-RAN-compliant E2 interface support. From O-RAN SC.
-- [NextMN-UE-Lite](https://github.com/nextmn/UE-Lite) `[2026-11]` - Experimental 5G UE simulator from the NextMN project. Companion to [gNB-Lite](https://github.com/nextmn/gNB-Lite) and [CP-Lite](https://github.com/nextmn/CP-Lite).
+- [NextMN-UE-Lite](https://github.com/nextmn/UE-Lite) `[2026-12]` - Experimental 5G UE simulator from the NextMN project. Companion to [gNB-Lite](https://github.com/nextmn/gNB-Lite) and [CP-Lite](https://github.com/nextmn/CP-Lite).
 - [Sionna Research Kit](https://github.com/NVlabs/sionna-rk) `[2026-10]` - GPU-accelerated research platform for AI-RAN from NVIDIA. Extends Sionna for AI-native radio access network research.
 - [xDevSM xApps Examples](https://github.com/wineslab/xDevSM-xapps-examples) `[2026-11]` - Reference xApps built on the xDevSM framework for OSC Near-RT RIC. Companion to xDevSM. From WiNES Lab.
 - [dApp-openairinterface5g](https://github.com/wineslab/dApp-openairinterface5g) `[2026-07]` - Custom OpenAirInterface 5G fork with the E3 Agent integrated for distributed Apps (dApps). From WiNES Lab.
@@ -479,6 +484,7 @@ For research and debugging:
 - [DECT-NR-Wireshark-dissector](https://github.com/Aalto5G/DECT-NR-Wireshark-dissector) `[2026-05]` - Wireshark dissector for DECT NR+ MAC packets, from Aalto University.
 - [Simu5G](https://github.com/Unipisa/Simu5G) `[2026-12]` - 5G NR and LTE/LTE-A user-plane simulation model for OMNeT++ and INET. From the University of Pisa.
 - [WiLabV2Xsim](https://github.com/V2Xgithub/WiLabV2Xsim) `[2026-12]` - System-level simulator of V2X networks: IEEE 802.11p and 5G NR sidelink Mode 2.
+- [5G-NR-Active-Sensing](https://github.com/MajidKhodakarami/5G-NR-Active-Sensing1) `[2026-12]` - 5G NR gNodeB-based integrated sensing and communication (ISAC) prototype using OpenAirInterface and USRP B210 in band n78, from SnT / University of Luxembourg.
 ### 4G
 
 - [OAI eNB/ gNB](https://gitlab.eurecom.fr/oai/openairinterface5g/wikis/home) `[2026-12]` - Open Air Interface RAN 4G eNB / 5G NR gNB to use on SDR-based radios.
@@ -603,6 +609,9 @@ For research and debugging:
 - [AT-D878-Open-Firmware](https://github.com/fatihatci42/AT-D878-Open-Firmware) `[2026-12]` - Modular open firmware, desktop CPS and flasher for AnyTone AT-D878 DMR radios, with an ARM Cortex-M4 emulator.
 - [SimpleScanner](https://github.com/kingsqueak/SimpleScanner) `[2026-12]` - Communications scanner for SDRplay receivers: AM, FM, P25, DMR, NXDN, D-STAR and System Fusion, with RadioReference import.
 - [mbevocoder](https://github.com/srcejon/mbevocoder) `[2026-11]` - AMBE, AMBE+2 and IMBE vocoder library with decoders, encoders and a transcoder for D-STAR, DMR, P25, NXDN and YSF.
+- [PagerView](https://github.com/YYC-CDN/PagerView) `[2026-12]` - FLEX and POCSAG pager decoder for Windows with direct RTL-SDR support and PDW-style message filtering.
+- [RadioFoundry CPS](https://github.com/insideTheFlux/radiofoundry-cps) `[2026-12]` - Native Rust codeplug editor (Windows, Linux, macOS) for RadioFoundry radios (DM-32UV first), editing FM, DMR Tier II/III, P25, NXDN and APRS channels.
+- [QRadioLink](https://codeberg.org/qradiolink/qradiolink) - GNU Radio-based Linux SDR transceiver and radio-over-IP application supporting ADALM-Pluto, LimeSDR, USRP, BladeRF and RTL-SDR. Hosted on **Codeberg**.
 
 ### Analog / 1G
 
@@ -643,9 +652,9 @@ For research and debugging:
 - [dtmb-sdr](https://github.com/ningzichun/dtmb-sdr) `[2026-10]` - DTMB (GB 20600-2006) software receiver for SDR devices and raw IQ files in C++20 and Python.
 - [sdr-ofdm-ip-protocol](https://github.com/DSR3164/sdr-ofdm-ip-protocol) `[2026-12]` - SDR-based IP tunneling protocol implementing OFDM modulation for point-to-point wireless networking.
 - [UHD](https://github.com/EttusResearch/uhd) `[2026-12]` - USRP Hardware Driver: host driver and API for all Ettus/NI USRP SDRs. FPGA sources: [EttusResearch/fpga](https://github.com/EttusResearch/fpga).
-- [LimeSuiteNG](https://github.com/myriadrf/LimeSuiteNG) `[2026-12]` - Next-generation driver and tools for LimeSDR boards from MyriadRF. Hardware designs: [LimeSDR-USB](https://github.com/myriadrf/LimeSDR-USB), [LimeSDR-Mini-v2](https://github.com/myriadrf/LimeSDR-Mini-v2), [LimeSDR-XTRX](https://github.com/myriadrf/LimeSDR-XTRX).
+- [LimeSuiteNG](https://github.com/myriadrf/LimeSuiteNG) `[2026-12]` - Next-generation driver and tools for LimeSDR boards from MyriadRF. Hardware designs: [LimeSDR-USB](https://github.com/myriadrf/LimeSDR-USB), [LimeSDR-Mini-v2](https://github.com/myriadrf/LimeSDR-Mini-v2), [LimeSDR-XTRX](https://github.com/myriadrf/LimeSDR-XTRX). Legacy driver: [LimeSuite](https://github.com/myriadrf/LimeSuite).
 - [SDRangel](https://github.com/f4exb/sdrangel) `[2026-12]` - SDR Rx/Tx software for Airspy, BladeRF, HackRF, LimeSDR, PlutoSDR, RTL-SDR, USRP and more, with DMR, dPMR, and other digital voice demodulators.
-- [GNU Radio](https://github.com/gnuradio/gnuradio) `[2026-11]` - Free software radio ecosystem with signal processing blocks for SDR. Base of many gr-* projects in this list. Next generation: [gnuradio4](https://github.com/gnuradio/gnuradio4).
+- [GNU Radio](https://github.com/gnuradio/gnuradio) `[2026-12]` - Free software radio ecosystem with signal processing blocks for SDR. Base of many gr-* projects in this list. Next generation: [gnuradio4](https://github.com/gnuradio/gnuradio4).
 - [GNU Radio 4.0](https://github.com/fair-acc/gnuradio4) `[2026-12]` - Next-generation GNU Radio flowgraph runtime in modern C++, developed with FAIR/GSI.
 - [gr-limesdr](https://github.com/myriadrf/gr-limesdr) `[2026-01]` - GNU Radio source and sink blocks for LimeSDR boards.
 - [SDRhound](https://github.com/wrait8/SDRhound) `[2026-12]` - Android RTL-SDR receiver with on-device demodulation: wideband radio, ADS-B, GSM control-channel analysis and satellite images.
@@ -658,7 +667,7 @@ For research and debugging:
 - [OpenISAC](https://github.com/zhouzhiwen2000/OpenISAC) `[2026-12]` - Open platform for real-time OFDM integrated sensing and communication (ISAC) experiments on SDR.
 - [python_5gtoolbox](https://github.com/hahaliu2001/python_5gtoolbox) `[2026-08]` - 3GPP-compliant 5G NR physical layer library in Python, with high-PHY and low-PHY implementations.
 - [AFDM-USRP-Demos](https://github.com/eric-hs-rou/AFDM-USRP-Demos) `[2026-08]` - Over-the-air USRP implementation of AFDM (affine frequency division multiplexing), a 6G waveform candidate.
-- [SDR++](https://github.com/AlexandreRouma/SDRPlusPlus) `[2026-11]` - Cross-platform SDR receiver for RTL-SDR, HackRF, Airspy, LimeSDR, USRP and more, with a plugin system.
+- [SDR++](https://github.com/AlexandreRouma/SDRPlusPlus) `[2026-12]` - Cross-platform SDR receiver for RTL-SDR, HackRF, Airspy, LimeSDR, USRP and more, with a plugin system.
 - [OnAir](https://github.com/adswill/OnAir) `[2026-12]` - SDR receiver for macOS, Windows and Linux: digital TV (DVB-T/T2, ATSC, ISDB-T, DTMB), DAB and HF digital modes.
 - [OrcSDR](https://github.com/hardcoreerik/OrcSDR) `[2026-12]` - Portable touchscreen SDR for the M5Stack Tab5 with RTL-SDR dongles: spectrum, waterfall, FM/AM, shortwave and ADS-B.
 - [openwrt-one-sdr](https://github.com/alphafox02/openwrt-one-sdr) `[2026-10]` - Wideband IQ capture on the OpenWrt One Wi-Fi radio (MediaTek MT7981): 40 MSps 14-bit VITA 49 over 2.5 GbE.
@@ -859,7 +868,7 @@ For research and debugging:
 - [open5gs-nms](https://github.com/paulmataruso/open5gs-nms) `[2026-12]` - Web-based network management UI for Open5GS.
 - [ONAP](https://github.com/onap/oom) `[2026-12]` - Open Network Automation Platform from the Linux Foundation (Gerrit mirrors). OOM deploys ONAP on Kubernetes. Components: [so](https://github.com/onap/so) (service orchestrator), [sdc](https://github.com/onap/sdc) (service design).
 - [TM Forum Open APIs](https://github.com/tmforum-apis/TMF620_ProductCatalog) `[2026-08]` - TM Forum Open API specifications under Apache 2.0, here the TMF620 Product Catalog API. Also: [TMF641 Service Order](https://github.com/tmforum-apis/TMF641_ServiceOrder), [JSON schemas](https://github.com/tmforum-rand/schemas).
-- [ODA Canvas](https://github.com/tmforum-oda/oda-canvas) `[2026-11]` - TM Forum reference implementation of the Open Digital Architecture canvas. Runs ODA components on Kubernetes.
+- [ODA Canvas](https://github.com/tmforum-oda/oda-canvas) `[2026-12]` - TM Forum reference implementation of the Open Digital Architecture canvas. Runs ODA components on Kubernetes.
 - [SigScale RIM](https://github.com/sigscale/rim) `[2024-06]` - Resource inventory management for service assurance (FM/PM), with TM Forum APIs.
 - [CGrateS_UI](https://github.com/Omnitouch/CGrateS_UI) `[2026-11]` - React UI for CGRateS. From Omnitouch.
 - [FreeRADIUS](https://github.com/FreeRADIUS/freeradius-server) `[2026-12]` - Multi-protocol AAA policy server. The most used open-source RADIUS server at ISPs and operators.
@@ -908,7 +917,7 @@ For research and debugging:
 - [webrtc-sip-gw](https://github.com/florian-h05/webrtc-sip-gw) `[2026-08]` - WebRTC-SIP gateway for AVM Fritz!Box, built on Kamailio and rtpengine.
 - [flowcat](https://github.com/AreevAI/flowcat) `[2026-11]` - Self-hosted, native-Rust runtime for real-time voice agents over SIP/WebRTC.
 - [VoiceBlender](https://github.com/VoiceBlender/voiceblender) `[2026-12]` - Programmable voice platform with SIP/WebRTC call control, multi-party mixing, recording, TTS/STT, and pluggable AI agents (ElevenLabs, VAPI, Pipecat, Deepgram), driven via REST API, webhooks, and a WebSocket event stream.
-- [active-call](https://github.com/miuda-ai/active-call) `[2026-11]` - A SIP/WebRTC voice agent.
+- [active-call](https://github.com/miuda-ai/active-call) `[2026-12]` - A SIP/WebRTC voice agent.
 - [OpenSIPS](https://opensips.org/) - GPL multi-functional SIP server: proxy, registrar, load balancer, SBC, NAT traversal. Former OpenSER. [SourceForge (legacy)](https://sourceforge.net/projects/opensips/) / [GitHub](https://github.com/OpenSIPS/opensips). Community Edition platforms: [SBC CE](https://github.com/OpenSIPS/opensips-sbc-ce), [SoftSwitch CE](https://github.com/OpenSIPS/opensips-softswitch-ce) ([config](https://github.com/OpenSIPS/opensips-softswitch-ce-config)), [AI Voice Connector CE](https://github.com/OpenSIPS/opensips-ai-voice-connector-ce). Other: [opensips-js](https://github.com/OpenSIPS/opensips-js) (browser SIP), [opensips-ng](https://github.com/OpenSIPS/opensips-ng) (next-gen prototype).
 - [P-KISS-SBC](https://github.com/mwolff44/pk-sbc) `[2026-10]` - Simple SIP/RTP session border controller built on Kamailio and RTPEngine.
 - [Flexisip](https://github.com/BelledonneCommunications/flexisip) `[2026-12]` - SIP proxy server with push notification gateway, presence and conference servers; powers the linphone.org infrastructure. From Belledonne Communications. Component libraries: [ortp](https://github.com/BelledonneCommunications/ortp) (RTP stack), [belle-sip](https://github.com/BelledonneCommunications/belle-sip) (SIP stack), [bzrtp](https://github.com/BelledonneCommunications/bzrtp) (ZRTP key exchange).
@@ -920,7 +929,7 @@ For research and debugging:
 - [FusionPBX](https://www.fusionpbx.com/) - Multi-tenant PBX and voice switch for FreeSWITCH with IVR, call center, provisioning and more. [SourceForge](https://sourceforge.net/directory/pbx/).
 - [AiPBX](https://github.com/mahirgul/AiPBX) `[2026-12]` - IP PBX and unified communications web portal for Asterisk 22, with a WebRTC softphone, call center, fax and AI plugins.
 - [PhonixPBX](https://github.com/PhonixPBX/PhonixPBX) `[2026-12]` - Appliance PBX firmware on Alpine Linux and Asterisk 22. Successor of AskoziaPBX.
-- [android-voice-sip-agent](https://github.com/sparkcyf/android-voice-sip-agent) `[2026-11]` - Turns an unrooted Android 11+ phone into a single-line cellular-to-SIP gateway that registers to your PBX.
+- [android-voice-sip-agent](https://github.com/sparkcyf/android-voice-sip-agent) `[2026-12]` - Turns an unrooted Android 11+ phone into a single-line cellular-to-SIP gateway that registers to your PBX.
 - [CellBridge-mac](https://github.com/SheldonJoO/cellbridge-mac) `[2026-09]` - Turns a Mac with an EG25-G or QDC507 4G module into a SIP gateway for VoLTE calls and SMS.
 - [DjangoPBX](https://codeberg.org/DjangoPBX/DjangoPBX) `[2026-02]` - Full-featured domain-based multi-tenant PBX driven by Django and FreeSWITCH with REST API, call center, and provisioning. Hosted on **Codeberg**.
 - [Sofia-SIP](https://github.com/freeswitch/sofia-sip) `[2026-12]` - Open-source SIP User-Agent library (RFC3261 compliant) maintained by FreeSWITCH. Originally from Nokia Research Center.
@@ -940,20 +949,20 @@ For research and debugging:
 - [aringo](https://github.com/cgrates/aringo) `[2026-03]` - Asterisk ARI connector in Go, maintained by the CGRateS team. Useful glue for integrating Asterisk with rating/CDR pipelines.
 - [beswitched](https://codeberg.org/tychosoft/beswitched) `[2026-04]` - eXosip-based SIP key-system/softswitch by David Sugar (GNU Bayonne author) targeting residential and small-office deployments. C++20, AGPLv3. Hosted on **Codeberg**.
 - [Fonoster](https://github.com/fonoster/fonoster) `[2026-12]` - Open-source alternative to Twilio: programmable voice/SMS APIs for building telephony applications. Monorepo for the Fonoster platform.
-- [heplify](https://github.com/sipcapture/heplify) `[2026-11]` - Lightweight HEP capture agent for HOMER. Captures SIP/RTCP/RTP and forwards to a HEP collector for VoIP troubleshooting and monitoring.
+- [heplify](https://github.com/sipcapture/heplify) `[2026-12]` - Lightweight HEP capture agent for HOMER. Captures SIP/RTCP/RTP and forwards to a HEP collector for VoIP troubleshooting and monitoring.
 - [heplify-server](https://github.com/sipcapture/heplify-server) `[2026-12]` - HEP capture server for HOMER. Receives, decodes and stores HEP-encapsulated SIP/RTC traffic. Companion to heplify.
 - [hepsim](https://github.com/sipcapture/hepsim) `[2026-11]` - Simulates varying phone calls by sending HEP, for HOMER demos and statistics.
 - [captagent](https://github.com/sipcapture/captagent) `[2026-12]` - 100% open-source packet capture agent for HEP/HOMER. C-based, supports SIP, RTCP, RTP, DNS and ISUP capture.
 - [homer-app](https://github.com/sipcapture/homer-app) `[2026-12]` - HOMER 7 frontend and API server (Go). Web UI and REST API for the SIP/VoIP/RTC packet capture and monitoring stack.
 - [opensips-cli](https://github.com/OpenSIPS/opensips-cli) `[2026-12]` - Official interactive CLI tool for controlling and monitoring OpenSIPS servers.
-- [opensips-cp](https://github.com/OpenSIPS/opensips-cp) `[2026-11]` - Official OpenSIPS Web Control Panel for system and user provisioning, MI/statistics inspection and module configuration.
-- [SIPssert](https://github.com/OpenSIPS/SIPssert) `[2026-10]` - Testing framework for complex VoIP setups, used to drive conformity tests of OpenSIPS scenarios. Companion repo: [sipssert-opensips-tests](https://github.com/OpenSIPS/sipssert-opensips-tests).
+- [opensips-cp](https://github.com/OpenSIPS/opensips-cp) `[2026-12]` - Official OpenSIPS Web Control Panel for system and user provisioning, MI/statistics inspection and module configuration.
+- [SIPssert](https://github.com/OpenSIPS/SIPssert) `[2026-12]` - Testing framework for complex VoIP setups, used to drive conformity tests of OpenSIPS scenarios. Companion repo: [sipssert-opensips-tests](https://github.com/OpenSIPS/sipssert-opensips-tests).
 - [docker-opensips](https://github.com/OpenSIPS/docker-opensips) `[2026-09]` - Official Docker image repository for OpenSIPS.
 - [opensips-mcp-server](https://github.com/OpenSIPS/opensips-mcp-server) `[2026-04]` - Model Context Protocol (MCP) server exposing OpenSIPS operations to LLM agents. Pair with [opensips-skills](https://github.com/VoicenterTeam/opensips-skills) for Claude Code.
 - [opensips-skills](https://github.com/VoicenterTeam/opensips-skills) `[2026-07]` - Claude Code plugin providing two coordinated Agent Skills for working with OpenSIPS. Companion to opensips-mcp-server.
 - [diago](https://github.com/emiago/diago) `[2026-12]` - VoIP framework in Go (built on sipgo) for building dialog-oriented telephony applications. Companion CLI: [gophone](https://github.com/emiago/gophone).
 - [diagox](https://github.com/emiago/diagox) `[2026-07]` - Simple Ingress/Egress service for SIP/RTP/WebRTC built on diago. Useful as a lightweight SBC-style component.
-- [voiptests](https://github.com/sippy/voiptests) `[2026-11]` - Meta-repository wiring up interop tests between latest OpenSIPS, Kamailio, Sippy B2BUA and rtpproxy.
+- [voiptests](https://github.com/sippy/voiptests) `[2026-12]` - Meta-repository wiring up interop tests between latest OpenSIPS, Kamailio, Sippy B2BUA and rtpproxy.
 - [libg722](https://github.com/sippy/libg722) `[2026-10]` - Maintained C implementation of the ITU-T G.722 wideband audio codec. Used by sippy/rtpproxy and other VoIP media stacks.
 - [SentryPeerHQ](https://github.com/SentryPeer/SentryPeerHQ) `[2026-12]` - Web/SaaS frontend for [SentryPeer](https://github.com/SentryPeer/SentryPeer): VoIP fraud detection and threat intelligence dashboard for SIP networks.
 
@@ -983,7 +992,7 @@ For research and debugging:
 - [stunner](https://github.com/firefart/stunner) `[2026-12]` - Stunner is a tool to test and exploit STUN, TURN and TURN over TCP servers.
 - [coturn](https://github.com/coturn/coturn) `[2026-12]` - Free open-source TURN and STUN server. The de-facto standard for NAT traversal in WebRTC and VoIP deployments.
 - [pion/turn](https://github.com/pion/turn) `[2026-12]` - Go library for building TURN clients and servers, from the Pion WebRTC project.
-- [pion/stun](https://github.com/pion/stun) `[2026-11]` - Go implementation of STUN (RFC 5389/8489). Companion library to pion/turn.
+- [pion/stun](https://github.com/pion/stun) `[2026-12]` - Go implementation of STUN (RFC 5389/8489). Companion library to pion/turn.
 - [pion/webrtc](https://github.com/pion/webrtc) `[2026-12]` - Pure Go implementation of the WebRTC API. Core protocol libraries: [ice](https://github.com/pion/ice), [rtp](https://github.com/pion/rtp), [rtcp](https://github.com/pion/rtcp), [srtp](https://github.com/pion/srtp), [sctp](https://github.com/pion/sctp), [datachannel](https://github.com/pion/datachannel), [interceptor](https://github.com/pion/interceptor).
 - [STUNTMAN](https://github.com/jselbie/stunserver) `[2026-05]` - Open-source STUN server and client implementing RFC 5389 with RFC 5769 test vectors.
 - [always-online-stun](https://github.com/pradt2/always-online-stun) `[2026-12]` - Curated list of publicly available STUN servers, validated and refreshed every hour.
@@ -1016,15 +1025,15 @@ For research and debugging:
 - [jigasi](https://github.com/jitsi/jigasi) `[2026-12]` - Jigasi: a server-side application acting as a gateway to Jitsi Meet conferences. Currently allows regular SIP clients to join meetings and provides transcription capabilities.
 - [atm0s-media-server](https://github.com/8xFF/atm0s-media-server) `[2026-12]` - Decentralized, Global-Scale Media Server written in Rust (WebRTC/Whip/Whep/Rtmp/Sip).
 - [jsip](https://github.com/usnistgov/jsip) `[2024-07]` - JSIP: Java SIP specification Reference Implementation (moved from java.net).
-- [sylkserver](https://github.com/AGProjects/sylkserver) `[2026-11]` - SIP/XMPP/WebRTC Application Server.
-- [mediaproxy](https://github.com/AGProjects/mediaproxy) `[2026-07]` - SIP media relay for RTP/RTCP and UDP streams, designed to work with OpenSIPS and Kamailio.
+- [sylkserver](https://github.com/AGProjects/sylkserver) `[2026-12]` - SIP/XMPP/WebRTC Application Server.
+- [mediaproxy](https://github.com/AGProjects/mediaproxy) `[2026-12]` - SIP media relay for RTP/RTCP and UDP streams, designed to work with OpenSIPS and Kamailio.
 - [python3-sipsimple](https://github.com/AGProjects/python3-sipsimple) `[2026-11]` - SIP SIMPLE SDK in Python: full SIP stack with audio, video, messaging, presence and file transfer. From AG Projects.
 - [blink-qt](https://github.com/AGProjects/blink-qt) `[2026-11]` - Blink SIP client for desktop (Qt), built on the SIP SIMPLE SDK. From AG Projects.
 - [sylk-webrtc](https://github.com/AGProjects/sylk-webrtc) `[2026-12]` - WebRTC client for SylkServer, supporting audio/video calls and conferencing. From AG Projects. Mobile client: [sylk-mobile](https://github.com/AGProjects/sylk-mobile) `[2026-07]`.
 - [OpenXCAP](https://github.com/AGProjects/openxcap) `[2026-07]` - Fully featured XCAP server (RFC 4825) for presence and resource-list management. From AG Projects.
 - [MSRPRelay](https://github.com/AGProjects/msrprelay) `[2026-07]` - MSRP relay (RFC 4976) for NAT traversal of MSRP sessions. From AG Projects.
 - [custompbx](https://github.com/custompbx/custompbx) `[2026-12]` - API server and Web GUI for FreeSWITCH written in Go and Angular.
-- [mod_audio_stream](https://github.com/amigniter/mod_audio_stream) `[2026-10]` - FreeSWITCH module to stream audio to websocket and receive response.
+- [mod_audio_stream](https://github.com/amigniter/mod_audio_stream) `[2026-12]` - FreeSWITCH module to stream audio to websocket and receive response.
 - [SEMS](https://github.com/sipwise/sems) `[2026-11]` - SIP Express Media Server: fast, flexible SIP application/media server for IVR, conferencing, B2BUA scenarios. Maintained by Sipwise.
 - [mod_bcg729](https://github.com/xadhoom/mod_bcg729) `[2025-07]` - FreeSWITCH G.729 module using the opensource bcg729 implementation by Belledonne Communications.
 - [sipgrep](https://github.com/sipcapture/sipgrep) `[2026-12]` - SIPGREP: Display and Troubleshoot SIP signaling over IP networks in console.
@@ -1130,7 +1139,7 @@ For research and debugging:
 - [astmanproxy](https://codeberg.org/augcampos/astmanproxy) - Asterisk Manager Proxy. Hosted on **Codeberg**.
 - Additional FreePBX sub-projects: [cdr](https://github.com/FreePBX/cdr), [cxpanel](https://github.com/FreePBX/cxpanel), [paging](https://github.com/FreePBX/paging), [userman](https://github.com/FreePBX/userman), [logfiles](https://github.com/FreePBX/logfiles), [xmpp](https://github.com/FreePBX/xmpp), [manager](https://github.com/FreePBX/manager), [restart](https://github.com/FreePBX/restart), +2 more
 - Additional sipcapture sub-projects: [HEP](https://github.com/sipcapture/HEP), [HEPop](https://github.com/sipcapture/HEPop), [awesome-hep](https://github.com/sipcapture/awesome-hep), [hepipe.js](https://github.com/sipcapture/hepipe.js), [hepipe](https://github.com/sipcapture/hepipe), [hep-js](https://github.com/sipcapture/hep-js), [captagent-js](https://github.com/sipcapture/captagent-js), +15 more
-- [baresip](https://github.com/baresip/baresip) `[2026-12]` - Modular SIP User-Agent library with audio/video, RTP, and ICE support.
+- [baresip](https://github.com/baresip/baresip) `[2026-12]` - Modular SIP User-Agent library with audio/video, RTP, and ICE support. Built on [libre](https://github.com/baresip/re).
 - [baresip-studio](https://github.com/juha-h/baresip-studio) `[2026-12]` - Android SIP client built on the baresip library.
 - [SIP.js](https://github.com/onsip/SIP.js) `[2026-06]` - Simple and powerful JavaScript SIP signaling library for the browser (WebRTC).
 - [sipsorcery](https://github.com/sipsorcery-org/sipsorcery) `[2026-12]` - WebRTC, SIP and VoIP library for C# and .NET, designed for real-time communications.
@@ -1139,7 +1148,7 @@ For research and debugging:
 - [secsipidx](https://github.com/asipto/secsipidx) `[2026-11]` - Secure SIP Identity Extensions (IETF STIR/SHAKEN) CLI and REST API tool.
 - [siphon](https://github.com/siphon-project/siphon-sip) `[2026-12]` - High-performance SIP proxy, B2BUA, and IMS platform with Python scripting.
 - [FSClient](https://github.com/mitchcapper/FSClient) `[2026-03]` - Full Windows softphone built on FreeSWITCH.
-- [Linphone](https://github.com/BelledonneCommunications/linphone-desktop) `[2026-11]` - Free SIP/VoIP video softphone from Belledonne Communications. GitHub mirrors of the linphone.org GitLab: [Android](https://github.com/BelledonneCommunications/linphone-android), [iOS](https://github.com/BelledonneCommunications/linphone-iphone).
+- [Linphone](https://github.com/BelledonneCommunications/linphone-desktop) `[2026-12]` - Free SIP/VoIP video softphone from Belledonne Communications. GitHub mirrors of the linphone.org GitLab: [Android](https://github.com/BelledonneCommunications/linphone-android), [iOS](https://github.com/BelledonneCommunications/linphone-iphone).
 - [esphome-intercom](https://github.com/n-IA-hane/esphome-intercom) `[2026-12]` - VoIP/SIP stack for ESPHome and Home Assistant: local SIP phones, softphone, and intercom support on ESP32 hardware.
 - [freeswitch_exporter](https://github.com/mroject/freeswitch_exporter) `[2026-07]` - Prometheus exporter for FreeSWITCH.
 - [kamailio_exporter](https://github.com/florentchauveau/kamailio_exporter) `[2026-07]` - Prometheus exporter for the Kamailio SIP server.
@@ -1153,8 +1162,8 @@ For research and debugging:
 - [ICTFAX](https://github.com/ictinnovations/ictfax) `[2026-12]` - Open-source fax server for inbound and outbound faxing over T.38 and G.711.
 - [GOfax.IP](https://github.com/gonicus/gofaxip) `[2026-11]` - T.38 fax-over-IP backend for HylaFAX using FreeSWITCH.
 - [sipx](https://github.com/codewandler/sipx) `[2026-10]` - Sans-IO SIP stack in Rust with transport, user agent, and call management abstractions.
-- [sipclients3](https://github.com/AGProjects/sipclients3) `[2026-10]` - Command-line SIP clients based on SIP SIMPLE SDK. From AG Projects.
-- [sylk-suite](https://github.com/AGProjects/sylk-suite) `[2026-10]` - Self-hosted SIP and WebRTC multimedia conference server suite. From AG Projects.
+- [sipclients3](https://github.com/AGProjects/sipclients3) `[2026-12]` - Command-line SIP clients based on SIP SIMPLE SDK. From AG Projects.
+- [sylk-suite](https://github.com/AGProjects/sylk-suite) `[2026-12]` - Self-hosted SIP and WebRTC multimedia conference server suite. From AG Projects.
 - ⚠️ [baresip-node](https://github.com/Siperb/baresip-node) `[2025-10]` - Node.js native addon embedding the Baresip SIP stack for VoIP application development.
 - [mod_hamradio](https://github.com/PripyatAutomations/mod_hamradio) `[2026-06]` - FreeSWITCH module interfacing amateur radio transceivers via sound cards and GPIO.
 - [ewsd-tools](https://gitea.osmocom.org/jolly/ewsd-tools) - Tools for managing Siemens EWSD switches, including a terminal for the OMT serial port. Hosted on **Osmocom Gitea**.
@@ -1188,7 +1197,7 @@ For research and debugging:
 - [ari4java](https://github.com/ari4java/ari4java) `[2026-08]` - Asterisk ARI bindings for Java.
 - [SimGo](https://github.com/myleo1/SimGo) `[2026-09]` - Containerized phone relay with a Quectel EC20 module and Asterisk. Bridges a SIM card to any SIP client for calls and SMS.
 - [SIPgram](https://github.com/vasmarfas/SIPgram) `[2026-11]` - Self-hosted SIP to Telegram voice gateway. FreePBX/Asterisk extensions ring as Telegram calls.
-- [Falcon](https://github.com/CallerAPI/Falcon) `[2026-10]` - SIP risk engine in Go that runs next to the switch. Verifies STIR/SHAKEN, names the signer and scores each INVITE.
+- [Falcon](https://github.com/CallerAPI/Falcon) `[2026-12]` - SIP risk engine in Go that runs next to the switch. Verifies STIR/SHAKEN, names the signer and scores each INVITE.
 - [osips-ui](https://github.com/gostkov/osips-ui) `[2026-11]` - Web GUI for OpenSIPS.
 - [RustSIPPhone](https://github.com/DjTim0n/RustSIPPhone) `[2026-11]` - Desktop SIP softphone in Rust with UDP/TCP/TLS/WS transports, G.711 audio, hold and transfer.
 - [sngrep](https://github.com/irontec/sngrep) `[2026-11]` - Terminal (ncurses) tool that shows SIP message flows as call ladders, live or from PCAP files.
@@ -1243,16 +1252,17 @@ For research and debugging:
 - [dialdeck](https://github.com/mzac/dialdeck) `[2026-12]` - Browser SIP phone with per-user SIP accounts and a built-in WebRTC-to-SIP gateway, in one Docker container.
 - [Q-PBX](https://github.com/qfiber/q-pbx) `[2026-12]` - API-first, multi-tenant PBX: an Elixir/Phoenix control plane on FreeSWITCH and Kamailio, with fax, webhooks and a REST API.
 - [caracola](https://github.com/netkubes/caracola) `[2026-12]` - SIP stack for Elixir (UA, registrar, proxy, B2BUA), a rewrite of NkSIP.
-- [openDECTcell](https://github.com/openDECTcell/opendectcell) `[2026-11]` - Open DECT base station for FRITZ!Box routers on OpenWrt: registers DECT handsets and bridges them to a SIP account.
+- [openDECTcell](https://github.com/openDECTcell/opendectcell) `[2026-12]` - Open DECT base station for FRITZ!Box routers on OpenWrt: registers DECT handsets and bridges them to a SIP account.
 - [corasip](https://github.com/anfecoraca/corasip) `[2026-11]` - SIP softphone for Linux built on Qt 6 and PJSIP, with TLS and SRTP.
 - [NovaDialer](https://github.com/noizemind/NovaDialer) `[2026-12]` - Android dialer that places calls over the SIM (GSM/VoLTE) or a SIP VoIP account.
+- [SipLink](https://github.com/tom231efa/siplink-android) `[2026-12]` - Android SIP softphone for IP PBX deployments with a self-hosted Go management platform for central provisioning.
 ### SS7
 
 - [Restcomm SS7](https://github.com/restcomm/jss7) `[2024-06]` - Open Source Java SS7 stack that allows Java apps to communicate with legacy SS7 communications equipment.
 - [Restcomm USSD Gateway](https://github.com/RestComm/ussdgateway) `[2024-01]` - Open source USSD Gateway based on Restcomm jSS7 stack. MAP-based USSD services over SS7/SIGTRAN.
 - [SigFW](https://github.com/P1sec/SigFW) `[2024-10]` - Open Source Signaling Firewall for SS7, Diameter filtering, antispoof and antisniff.
 - [yate](https://github.com/yatevoip/yate) `[2026-11]` - Open Source Telephony engine with support of MTP2/MTP3 over TDM, M2PA, M2UA, M3UA, SCCP, TCAP
-- [libtcap](https://github.com/sipwise/libtcap) `[2026-10]` - C library for extracting fields from Sigtran TCAP/INAP messages. From Sipwise.
+- [libtcap](https://github.com/sipwise/libtcap) `[2026-12]` - C library for extracting fields from Sigtran TCAP/INAP messages. From Sipwise.
 - [libss7](https://github.com/asterisk/libss7) `[2026-08]` - SS7 library (MTP2, MTP3 and ISUP) used by Asterisk and DAHDI for SS7 links on E1/T1 cards.
 - [ulibgsmmap](https://github.com/andreasfink/ulibgsmmap) `[2026-10]` - SS7 GSM MAP library based on ulib. Related: [ulibtcap](https://github.com/andreasfink/ulibtcap), [ulibsms](https://github.com/andreasfink/ulibsms).
 
@@ -1339,7 +1349,7 @@ Fixed networks: broadband access (BNG, PON, DSL, DOCSIS), CPE management, PSTN/I
 - [bng](https://github.com/codelaboratoryltd/bng) `[2026-03]` - eBPF-accelerated Broadband Network Gateway for Kubernetes edge deployments. Coordination service: [nexus](https://github.com/codelaboratoryltd/nexus).
 - [rp-pppoe](https://codeberg.org/dskoll/rp-pppoe) - PPPoE client, server and relay for Linux. Hosted on **Codeberg**.
 - [zouppp](https://github.com/hujun-open/zouppp) `[2026-10]` - Go modules that implement PPPoE, PPP and related protocols, with a load-test client.
-- [LibreQoS](https://github.com/LibreQoE/LibreQoS) `[2026-11]` - Self-hosted traffic management and network operations platform for ISPs. Uses CAKE and fq_codel to reduce bufferbloat per subscriber.
+- [LibreQoS](https://github.com/LibreQoE/LibreQoS) `[2026-12]` - Self-hosted traffic management and network operations platform for ISPs. Uses CAKE and fq_codel to reduce bufferbloat per subscriber.
 - [BNG Blaster](https://github.com/rtbrick/bngblaster) `[2026-12]` - Network tester for access and routing protocols (PPPoE, IPoE, L2TP, IS-IS, BGP). Emulates a large number of subscribers. From RtBrick.
 - [pppoe-retriever](https://github.com/guillermodotn/pppoe-retriever) `[2026-07]` - Extracts the PPPoE credentials from ISP-locked routers.
 - [pppoe-half-bridge](https://github.com/arcboxlabs/pppoe-half-bridge) `[2026-08]` - Turns an OpenWrt device into a PPPoE offload device.
@@ -1371,6 +1381,8 @@ Fixed networks: broadband access (BNG, PON, DSL, DOCSIS), CPE management, PSTN/I
 - [ma5671a-openwrt](https://github.com/juanmreyesa/ma5671a-openwrt) `[2026-11]` - OpenWrt feed for the MA5671A GPON SFP stick (Lantiq Falcon): OMCI daemon, GPL drivers, voice and LuCI.
 - [zte-f6600p-exporter](https://github.com/vevsvevs/zte-f6600p-exporter) `[2026-11]` - Configuration exporter for the ZTE F6600P ONT: Type 6 decryption, GPON information and optional temporary Telnet access.
 - [g2425g-openwrt](https://github.com/dtechterminal/g2425g-openwrt) `[2026-12]` - OpenWrt for the Nokia G-2425G GPON ONT (EcoNet EN7528), installed in the second firmware slot, with GPON support.
+- [udr7-sfp-2.5g](https://github.com/MeGunes/udr7-sfp-2.5g) `[2026-12]` - Kernel module port for the UniFi Dream Router 7 enabling 2.5G GPON/XGS-PON SFP sticks at 2.5G SGMII+ / HSGMII without a media converter.
+- [X-XG2010G](https://github.com/xmxiaom/X-XG2010G) `[2026-11]` - OpenWrt / ImmortalWrt firmware build for the Gemtek XG2010G 10G PON ONT (Airoha AN7581) with GPON/EPON support.
 
 ### DSL & DOCSIS
 
@@ -1378,7 +1390,7 @@ Fixed networks: broadband access (BNG, PON, DSL, DOCSIS), CPE management, PSTN/I
 - [xdsl-exporter](https://github.com/Dentrax/xdsl-exporter) `[2023-03]` - Prometheus exporter for xDSL line statistics.
 - [docsis](https://github.com/rlaager/docsis) `[2026-12]` - Encodes a DOCSIS binary configuration file from a text configuration file, and decodes it.
 - [OSCAR](https://github.com/Comcast/Oscar) `[2026-12]` - Java API and command-line tools for encoding and decoding DOCSIS, PacketCable, DPoE and DPoG configuration files. From Comcast.
-- [OSCAR-UI](https://github.com/mgarcia01752/oscar-ui) `[2026-11]` - Windows and Ubuntu desktop editor for viewing, editing and inspecting cable modem configuration files using OSCAR.
+- [OSCAR-UI](https://github.com/mgarcia01752/oscar-ui) `[2026-12]` - Windows and Ubuntu desktop editor for viewing, editing and inspecting cable modem configuration files using OSCAR.
 - [bcm2-utils](https://github.com/jclehner/bcm2-utils) `[2025-02]` - Utilities to dump and edit the firmware and configuration of Broadcom-based cable modems.
 - [DOCSight](https://github.com/itsDNNS/docsight) `[2026-12]` - Self-hosted DOCSIS monitor that records signal levels and incidents as evidence of cable faults.
 - [cable_modem_monitor](https://github.com/solentlabs/cable_modem_monitor) `[2026-12]` - Home Assistant integration that monitors the signal quality of cable modems.
@@ -1487,7 +1499,7 @@ Fixed networks: broadband access (BNG, PON, DSL, DOCSIS), CPE management, PSTN/I
 
 
 - [librespacefoundation/python-satellitetle](https://gitlab.com/librespacefoundation/python-satellitetle) `[2026-06]` - Fetch satellite TLEs from various online sources. Hosted on **GitLab**.
-- [librespacefoundation/picobus](https://gitlab.com/librespacefoundation/picobus) `[2026-11]` - 8p pico-satellite deployer. Hosted on **GitLab**.
+- [librespacefoundation/picobus](https://gitlab.com/librespacefoundation/picobus) `[2026-12]` - 8p pico-satellite deployer. Hosted on **GitLab**.
 - [librespacefoundation/pystrf](https://gitlab.com/librespacefoundation/pystrf) `[2026-09]` - Python based radio frequency satellite tracking. Hosted on **GitLab**.
 - [satellite-solar-power-budget](https://gitlab.com/librespacefoundation/satellite-solar-power-budget) Hosted on **GitLab**.
 - [satnogs-ops](https://gitlab.com/librespacefoundation/satnogs-ops) `[2026-10]` - Repository for tracking SatNOGS Operations Hosted on **GitLab**.
@@ -1505,19 +1517,21 @@ Fixed networks: broadband access (BNG, PON, DSL, DOCSIS), CPE management, PSTN/I
 - [SatDump](https://github.com/SatDump/SatDump) `[2026-11]` - Generic satellite data processing software: SDR recording, demodulation and decoding for weather and other satellites.
 - [iridium-sniffer](https://github.com/alphafox02/iridium-sniffer) `[2026-11]` - Standalone Iridium satellite burst detector and demodulator in C.
 - [OpenNTN](https://github.com/ant-uni-bremen/OpenNTN) `[2026-12]` - Sionna extension with the 3GPP TR 38.811 NTN channel models for dense urban, urban and suburban scenarios.
-- [gr-satellites](https://github.com/daniestevez/gr-satellites) `[2026-11]` - GNU Radio decoders for the telemetry of many amateur and research satellites.
-- [Gpredict](https://github.com/csete/gpredict) `[2026-11]` - Satellite tracking and orbit prediction application with radio and antenna rotator control.
+- [gr-satellites](https://github.com/daniestevez/gr-satellites) `[2026-12]` - GNU Radio decoders for the telemetry of many amateur and research satellites.
+- [Gpredict](https://github.com/csete/gpredict) `[2026-12]` - Satellite tracking and orbit prediction application with radio and antenna rotator control.
 - [ns3-thz-ntn](https://github.com/Muhammaduazir69/ns3-thz-ntn) `[2026-12]` - ns-3 module for terahertz non-terrestrial networks with satellite, mmWave and O-RAN integration.
 - [ntn-cho-framework](https://github.com/Muhammaduazir69/ntn-cho-framework) `[2026-12]` - ns-3 framework for 3GPP Rel-17 conditional handover in LEO satellite networks, with time-to-exit prediction.
 - [MOSAIC](https://github.com/lancs-net/MOSAIC) `[2025-09]` - Testbed to combine 5G and LEO satellite links for NTN experiments.
-- [Dishylink](https://github.com/DaveyHert/Dishylink) `[2026-11]` - Desktop and browser app for macOS and Windows that monitors the performance and health of a Starlink dish.
+- [Dishylink](https://github.com/DaveyHert/Dishylink) `[2026-12]` - Desktop and browser app for macOS and Windows that monitors the performance and health of a Starlink dish.
 - [Raspberry-Downlink](https://github.com/holifo/raspberry-downlink) `[2026-12]` - METEOR-M2 LRPT ground station for Raspberry Pi with live SatDump decoding, a satellite map and a web panel.
 - [thaumas](https://github.com/alphafox02/thaumas) `[2026-12]` - FPGA and ARM firmware that turns a Pluto-class SDR into a stand-alone Iridium receiver for SBD and ACARS messages.
+- [ESP32-C5 DATV Beacon](https://github.com/Photoluis/ESP32-C5_13-6CM_pdx-datv-beacon) `[2026-11]` - Dual-band DVB-S2 DATV beacon (13 cm and 6 cm) on an ESP32-C5 using the Wi-Fi transmitter as an I/Q modulator.
+- [DATVision](https://github.com/HB9IIU/DATVision) `[2026-11]` - DVB-S and DVB-S2 receiver for RTL-SDR and ADALM-Pluto targeting QO-100 and terrestrial ATV, with spectrum view, video decoding and LAN streaming.
 
 ## LPWAN / LoRaWAN
 
 - [The Things Stack](https://github.com/TheThingsNetwork/lorawan-stack) `[2026-12]` - Open-source LoRaWAN Network Server. Powers The Things Network and The Things Industries.
-- [ChirpStack](https://github.com/chirpstack/chirpstack) `[2026-12]` - Open-source LoRaWAN Network Server with Class A/B/C, multicast, FUOTA, and MQTT/HTTP integrations.
+- [ChirpStack](https://github.com/chirpstack/chirpstack) `[2026-12]` - Open-source LoRaWAN Network Server with Class A/B/C, multicast, FUOTA, and MQTT/HTTP integrations. REST proxy: [chirpstack-rest-api](https://github.com/chirpstack/chirpstack-rest-api).
 - [chirpstack-packet-multiplexer](https://github.com/chirpstack/chirpstack-packet-multiplexer) `[2026-10]` - Forward Semtech UDP packet-forwarder data to multiple LoRaWAN network servers simultaneously.
 - [Helium router](https://github.com/helium/router) `[2026-11]` - LoRaWAN Network Server used by the Helium network, in Erlang.
 - [LoRa_Craft](https://github.com/PentHertz/LoRa_Craft) `[2025-11]` - Some Scapy layers and tools to study LoRa PHY and LoRaWAN.
@@ -1526,7 +1540,7 @@ Fixed networks: broadband access (BNG, PON, DSL, DOCSIS), CPE management, PSTN/I
 - [maverick](https://github.com/antonygiomarxdev/maverick) `[2026-04]` - Offline-first LoRaWAN gateway + network server in a single binary. Runs on Raspberry Pi. No cloud required.
 - [ttn-gateway-collector](https://github.com/bertrik/ttn-gateway-collector) `[2026-11]` - Collects data from multiple TTN (v3) gateways for LoRaWAN traffic analysis.
 - [nixos-lorawan-gateway](https://github.com/DistRap/nixos-lorawan-gateway) `[2025-09]` - NixOS LoRaWAN Gateway.
-- [elora](https://github.com/Orange-OpenSource/elora) `[2026-05]` - An ns-3 module for end-to-end LoRaWAN emulation with real network server stacks.
+- [elora](https://github.com/Orange-OpenSource/elora) `[2026-12]` - An ns-3 module for end-to-end LoRaWAN emulation with real network server stacks.
 - [wisevision_lorawan_bridge](https://github.com/wise-vision/wisevision_lorawan_bridge) `[2026-04]` - Streams data from ChirpStack / LoRaWAN gateways straight into ROS 2 topics.
 - [chirpstack-basicstation-eu868](https://github.com/furkankayam/chirpstack-basicstation-eu868) `[2026-03]` - ✅ Production-ready ChirpStack v4 LoRaWAN stack with BasicStation gateway support on Docker.
 - [lorawan-simulator](https://github.com/emanuele-dedonatis/lorawan-simulator) `[2026-02]` - An open-source LoRaWAN® network simulator to simulate multiple gateways and devices for testing LoRaWAN® applications without physical hardware.
@@ -1583,8 +1597,8 @@ Fixed networks: broadband access (BNG, PON, DSL, DOCSIS), CPE management, PSTN/I
 - [lorawan-frequency-plans](https://github.com/TheThingsNetwork/lorawan-frequency-plans) `[2026-07]` - LoRaWAN regional frequency plans used by The Things Stack.
 - [MeshCoreSniffer](https://github.com/SarahRoseLives/MeshCoreSniffer) `[2026-12]` - Real-time RTL-SDR sniffer for MeshCore LoRa traffic: group text and adverts.
 - [meshtasticd-proxmox](https://github.com/meshtastic/meshtasticd-proxmox) `[2026-11]` - Proxmox VE container template for meshtasticd nodes: simulated nodes that mesh over UDP, or on air with a CH341 LoRa board.
-- [Meshtastic](https://github.com/meshtastic/firmware) `[2026-12]` - Official firmware of Meshtastic, an open-source, off-grid LoRa mesh communication system. Clients: [Android](https://github.com/meshtastic/Meshtastic-Android), [Apple](https://github.com/meshtastic/Meshtastic-Apple), [web](https://github.com/meshtastic/web) and [Python CLI](https://github.com/meshtastic/python). Other official tools: [device-ui](https://github.com/meshtastic/device-ui), [protobufs](https://github.com/meshtastic/protobufs), [web-flasher](https://github.com/meshtastic/web-flasher), [Rust library](https://github.com/meshtastic/rust), [network-management-client](https://github.com/meshtastic/network-management-client), [site-planner](https://github.com/meshtastic/meshtastic-site-planner), [Home Assistant integration](https://github.com/meshtastic/home-assistant), [ATAK plugin](https://github.com/meshtastic/ATAK-Plugin) and [Arduino library](https://github.com/meshtastic/Meshtastic-arduino).
-- [MeshCore](https://github.com/meshcore-dev/MeshCore) `[2026-12]` - Lightweight hybrid-routing mesh protocol and firmware for LoRa packet radios. Clients: [meshcore-open](https://github.com/zjs81/meshcore-open) (Flutter); signed over-the-air repeater updates: [meshcore-ota](https://github.com/funkmesh-deutschland/meshcore-ota). Official tools: [meshcore-cli](https://github.com/meshcore-dev/meshcore-cli), [Python bindings](https://github.com/meshcore-dev/meshcore_py) and [Home Assistant integration](https://github.com/meshcore-dev/meshcore-ha).
+- [Meshtastic](https://github.com/meshtastic/firmware) `[2026-12]` - Official firmware of Meshtastic, an open-source, off-grid LoRa mesh communication system. Clients: [Android](https://github.com/meshtastic/Meshtastic-Android), [Apple](https://github.com/meshtastic/Meshtastic-Apple), [web](https://github.com/meshtastic/web) and [Python CLI](https://github.com/meshtastic/python). Other official tools: [device-ui](https://github.com/meshtastic/device-ui), [protobufs](https://github.com/meshtastic/protobufs), [web-flasher](https://github.com/meshtastic/web-flasher), [Rust library](https://github.com/meshtastic/rust), [network-management-client](https://github.com/meshtastic/network-management-client), [site-planner](https://github.com/meshtastic/meshtastic-site-planner), [Home Assistant integration](https://github.com/meshtastic/home-assistant), [ATAK plugin](https://github.com/meshtastic/ATAK-Plugin), [Arduino library](https://github.com/meshtastic/Meshtastic-arduino) and [MCP server](https://github.com/meshtastic/meshtastic-mcp).
+- [MeshCore](https://github.com/meshcore-dev/MeshCore) `[2026-12]` - Lightweight hybrid-routing mesh protocol and firmware for LoRa packet radios. Clients: [meshcore-open](https://github.com/zjs81/meshcore-open) (Flutter); signed over-the-air repeater updates: [meshcore-ota](https://github.com/funkmesh-deutschland/meshcore-ota). Official tools: [meshcore-cli](https://github.com/meshcore-dev/meshcore-cli), [Python bindings](https://github.com/meshcore-dev/meshcore_py), [Home Assistant integration](https://github.com/meshcore-dev/meshcore-ha), [JS library](https://github.com/meshcore-dev/meshcore.js), [map](https://github.com/meshcore-dev/map.meshcore.io) and [web flasher](https://github.com/meshcore-dev/flasher.meshcore.io).
 - [ClusterDuck Protocol](https://github.com/ClusterDuck-Protocol/ClusterDuck-Protocol) `[2026-08]` - Firmware for an ad-hoc LoRa mesh of IoT devices, for disaster response when networks are down.
 - [LoRaMesher](https://github.com/LoRaMesher/LoRaMesher) `[2026-12]` - Library that implements a distance-vector routing protocol for messages between LoRa nodes.
 - [MeshTNC](https://github.com/datapartyjs/MeshTNC) `[2026-10]` - Turns consumer LoRa radios into KISS TNC packet radio modems.
@@ -1594,12 +1608,12 @@ Fixed networks: broadband access (BNG, PON, DSL, DOCSIS), CPE management, PSTN/I
 - [potato-mesh](https://github.com/l5yth/potato-mesh) `[2026-12]` - Federated node dashboard for local Meshtastic, MeshCore and Reticulum communities.
 - [meshing-around](https://github.com/SpudGunMan/meshing-around) `[2026-11]` - BBS, games and alert bot scripts for Meshtastic.
 - [MeshSense](https://github.com/Affirmatech/MeshSense) `[2025-10]` - Connects to a Meshtastic node over Bluetooth or Wi-Fi and shows live node, signal and traceroute information.
-- [contact](https://github.com/pdxlocations/contact) `[2026-11]` - Curses console client for Meshtastic: mesh chat and device configuration from the terminal.
+- [contact](https://github.com/pdxlocations/contact) `[2026-12]` - Curses console client for Meshtastic: mesh chat and device configuration from the terminal.
 - [meshmap.net](https://github.com/brianshea2/meshmap.net) `[2026-10]` - Map of Meshtastic nodes heard over MQTT.
 - [meshtastic-matrix-relay](https://github.com/jeremiah-k/meshtastic-matrix-relay) `[2026-12]` - Relay between a Matrix room and a Meshtastic radio.
 - [Remote-Terminal-for-MeshCore](https://github.com/jkingsman/Remote-Terminal-for-MeshCore) `[2026-07]` - Remote client for MeshCore radios with packet capture, store-and-decrypt, bots and MQTT.
 - [CoreScope](https://github.com/Kpa-clawbot/CoreScope) `[2026-12]` - MeshCore network analyzer: live packet view, replay, channel decryption, node health and analytics.
-- [MeshCoreOne](https://github.com/Avi0n/MeshCoreOne) `[2026-12]` - Native MeshCore client for iPhone, iPad and Mac.
+- [MeshCoreOne](https://github.com/MeshCore-One/MeshCoreOne) `[2026-12]` - Native MeshCore client for iPhone, iPad and Mac.
 - [meshcore-bot](https://github.com/agessaman/meshcore-bot) `[2026-12]` - Extensible utility bot for MeshCore networks.
 - [openhop_repeater](https://github.com/openhop-dev/openhop_repeater) `[2026-12]` - MeshCore repeater daemon in Python for Linux hosts with SPI LoRa radios. Library: [openhop_core](https://github.com/openhop-dev/openhop_core).
 - [MeshCoreTRX](https://github.com/SarahRoseLives/MeshCoreTRX) `[2026-10]` - Full-duplex MeshCore transceiver for the ADALM-PLUTO SDR.
@@ -1622,6 +1636,23 @@ Fixed networks: broadband access (BNG, PON, DSL, DOCSIS), CPE management, PSTN/I
 - [termtastic](https://github.com/acelot/termtastic) `[2026-12]` - Terminal console client for Meshtastic, in Rust.
 - [flokk](https://github.com/fiskeben/flokk) `[2026-12]` - Go CLI to administer Meshtastic nodes over serial, TCP or BLE, with an IRC bridge.
 - [meshtastic-telegram-gateway](https://github.com/tb0hdan/meshtastic-telegram-gateway) `[2025-11]` - Telegram bot that forwards messages to and from Meshtastic devices.
+- [MESH-API](https://github.com/mr-tbot/mesh-api) `[2026-11]` - Off-grid message router, API gateway and MCP server supporting both Meshtastic and MeshCore nodes with cross-network routing.
+- [MeshCore-Cardputer-ADV](https://github.com/Stachugit/MeshCore-Cardputer-ADV) `[2026-01]` - Standalone MeshCore firmware for the M5Stack Cardputer ADV with LoRa radio support.
+- [MeshZero](https://github.com/s0liton/MeshZero) `[2026-11]` - Native Meshtastic client for the M5Stack CardputerZero with the Cap LoRa-1262.
+- [meshcore-zero](https://github.com/unagisan69/meshcore-zero) `[2026-12]` - Standalone MeshCore messaging client for the M5Stack CardputerZero with the SX1262 LoRa cap.
+- [Highbridge](https://github.com/Kabifff/Highbridge) `[2026-12]` - Cross-protocol mesh radio client and bridge for Android and desktop interfacing with Meshtastic, MeshCore and Reticulum (RNode) radios.
+- [Scooby Deck](https://github.com/5c00byD00/scooby-deck) `[2026-12]` - Dual-mesh firmware for the LilyGO T-Deck Plus running both MeshCore and Meshtastic on a single SX1262 radio.
+- [meshcore-sensecap-m2](https://github.com/andyfowler/meshcore-sensecap-m2) `[2026-12]` - MeshCore repeater and observer firmware for the Seeed SenseCAP M2 LoRa gateway (OpenWrt + openHop).
+- [LibreTag](https://github.com/jooray/libretag) `[2026-12]` - Open-source encrypted LoRa location tracker tags over MeshCore with Nostr bridges.
+- [meshtastic-rust](https://github.com/Peaks2000/meshtastic-rust) `[2026-11]` - Native Rust and GTK4 desktop client for Meshtastic over USB, Wi-Fi/TCP and BLE.
+- [MESHCORE-ATAK-Plugin](https://github.com/danielciscoswart/MESHCORE-ATAK-Plugin) `[2026-11]` - ATAK-CIV plugin connecting Android ATAK to a MeshCore LoRa radio over Bluetooth.
+- [MeshCore-P4](https://github.com/Skillie-ZA/MeshCore-P4) `[2026-12]` - MeshCore firmware for ESP32-P4 touchscreens (M5Stack Tab5 and Guition JC1060) with a live mesh traffic map.
+- [meshcore-meshtastic-ble-bridge](https://github.com/Vilda007/meshcore-meshtastic-ble-bridge) `[2026-11]` - BLE bridge between MeshCore and Meshtastic LoRa networks on a Raspberry Pi with web dashboard and offline queues.
+- [meshcore-room-server-extended-multiroom](https://github.com/pmalecek/meshcore-room-server-extended-multiroom) `[2026-12]` - MeshCore room server firmware adding up to 4 sub-rooms on a single node hub.
+- [ridgehop](https://github.com/Joaquincuevas/ridgehop) `[2026-12]` - LoRa and Meshtastic RF link planner and MCP server using terrain elevation and ITM propagation modeling.
+- [meshcore-loraota](https://github.com/lmartini/meshcore-loraota) `[2026-12]` - MeshCore fork adding direct over-the-air firmware updates over LoRa and battery management for remote repeaters.
+- [meshscan-zero](https://github.com/mfiumara/meshscan-zero) `[2026-11]` - Receive-only LoRa scanner and web dashboard for M5Stack CardputerZero decoding MeshCore, Meshtastic and raw LoRa.
+- [Chirptenna](https://github.com/sqtactical/chirptenna) `[2026-12]` - Printed PCB antenna generator for LoRa/Meshtastic and 2.4 GHz with openEMS simulation, KiCad/Gerber export and NanoVNA workflow.
 
 ## Wi-Fi
 
@@ -1635,6 +1666,8 @@ Fixed networks: broadband access (BNG, PON, DSL, DOCSIS), CPE management, PSTN/I
 - [vwifi](https://github.com/Raizo62/vwifi) `[2026-11]` - Simulates Wi-Fi (802.11) between virtual machines with mac80211_hwsim interfaces. Useful for Wi-Fi labs without radios.
 - [RadAir](https://github.com/sarsdev-tr/RadAir) `[2026-12]` - Offline IEEE 802.11 PHY airtime analyzer and spectrum viewer in Rust.
 - [mdlayher/wifi](https://github.com/mdlayher/wifi) `[2026-12]` - Go package for IEEE 802.11 device actions and statistics over nl80211.
+- [VirtualAP](https://github.com/ravindu644/VirtualAP) `[2026-12]` - Turns a rooted Android device into a hostapd-powered Wi-Fi access point and OpenWrt router with VPN tunneling and repeater mode.
+- [halowscope](https://github.com/alphafox02/halowscope) `[2026-10]` - 2.4 GHz spectrum analyzer streamed over Wi-Fi HaLow (802.11ah) on an ESP32-S3 HaLow module.
 
 ### CSI Sensing
 
@@ -1654,6 +1687,8 @@ Fixed networks: broadband access (BNG, PON, DSL, DOCSIS), CPE management, PSTN/I
 - [WIFI_CSI_based_HAR](https://github.com/Retsediv/WIFI_CSI_based_HAR) `[2026-07]` - Human activity recognition from Wi-Fi CSI with deep-learning models.
 - [WiFi-CSI-Human-Pose-Detection-V2](https://github.com/euaziel/-WiFi-CSI-Human-Pose-Detection-V2) `[2026-09]` - Camera-free human pose estimation from Wi-Fi CSI with deep learning.
 - [Awesome-WiFi-CSI-Sensing](https://github.com/NTUMARS/Awesome-WiFi-CSI-Sensing) `[2025-07]` - List of papers, datasets and tools for Wi-Fi CSI sensing.
+- [ESP-PPB](https://github.com/jonathanmuller/esp-ppb) `[2026-03]` - Wireless ESP32-C3 Wi-Fi CSI synchronization platform that phase-locks multiple nodes over the air using Wi-Fi FTM and a VCTCXO to sub-PPB accuracy.
+- [Tab5-Monster-C5-CSI-Human-Sensing](https://github.com/skizzophrenic/Tab5-Monster-C5-CSI-Human-Sensing) `[2026-11]` - Passive Wi-Fi CSI presence, motion and breathing sensing firmware for M5Stack Tab5 with M5MonsterC5.
 
 ## Protocols
 
@@ -1735,7 +1770,7 @@ Fixed networks: broadband access (BNG, PON, DSL, DOCSIS), CPE management, PSTN/I
 - [packetdrill (nplab)](https://github.com/nplab/packetdrill) `[2026-11]` - packetdrill network stack test tool with SCTP and UDP-Lite support, from the FH Münster SCTP team.
 - [dcsctp](https://github.com/webrtc/dcsctp) `[2026-12]` - SCTP implementation for WebRTC data channels, from the WebRTC project.
 - [sctplib](https://github.com/dreibh/sctplib) `[2026-10]` - User-space SCTP implementation. Related: [socketapi](https://github.com/dreibh/socketapi), [tsctp](https://github.com/dreibh/tsctp) test tool.
-- [sctp-proto](https://github.com/algesten/sctp-proto) `[2026-11]` - Sans-IO SCTP implementation in Rust.
+- [sctp-proto](https://github.com/algesten/sctp-proto) `[2026-12]` - Sans-IO SCTP implementation in Rust.
 - [lksctp-tools](https://github.com/sctp/lksctp-tools) `[2026-10]` - Linux kernel SCTP user-space library (libsctp) and test tools.
 - [nerva](https://github.com/praetorian-inc/nerva) `[2026-12]` - Fast service fingerprinting CLI for 170+ protocols over TCP, UDP and SCTP. From Praetorian.
 
@@ -1771,7 +1806,7 @@ Fixed networks: broadband access (BNG, PON, DSL, DOCSIS), CPE management, PSTN/I
 - [diameter-rs](https://github.com/lwlee2608/diameter-rs) `[2026-10]` - Rust implementation of the Diameter Protocol (RFC 6733).
 - [SigScale RADIUS](https://github.com/sigscale/radierl) `[2026-11]` - RADIUS protocol stack for Erlang with EAP and DIAMETER transport support. Part of the SigScale telecom stack.
 - [quarkus-jdiameter](https://github.com/quarkiverse/quarkus-jdiameter) `[2026-11]` - Quarkus extension adding Diameter protocol support, based on jDiameter.
-- [VolkDS/diameter](https://github.com/VolkDS/diameter) `[2026-10]` - Implementation of the Diameter Base Protocol (RFC 6733) for C++.
+- [VolkDS/diameter](https://github.com/VolkDS/diameter) `[2026-12]` - Implementation of the Diameter Base Protocol (RFC 6733) for C++.
 - [blorticus-go/diameter](https://github.com/blorticus-go/diameter) `[2026-03]` - Diameter protocol implementation for Golang.
 - [sparta-diameter](https://github.com/sipgate/sparta-diameter) `[2026-12]` - RFC 6733 Diameter protocol implementation in Java 17, from sipgate.
 - [VectorCore DRA](https://github.com/vectorcore-mobile/vectorcore-dra) `[2026-08]` - Diameter Routing Agent (DRA) for LTE networks.
@@ -1863,7 +1898,7 @@ Fixed networks: broadband access (BNG, PON, DSL, DOCSIS), CPE management, PSTN/I
 ### Containers, Kubernetes
 
 - [das-schiff-network-operator](https://github.com/telekom/das-schiff-network-operator) `[2026-12]` - Kubernetes-operator to declaratively manage EVPN-to-the-Host deployments using custom resources.
-- [Intel Multus CNI plugin](https://github.com/intel/multus-cni) `[2026-11]` - Multus CNI is a container network interface (CNI) plugin for Kubernetes that enables attaching multiple network interfaces to pods from Intel.
+- [Intel Multus CNI plugin](https://github.com/intel/multus-cni) `[2026-12]` - Multus CNI is a container network interface (CNI) plugin for Kubernetes that enables attaching multiple network interfaces to pods from Intel.
 - [Intel SRVIOV/DPDK CNI plugin](https://github.com/intel/sriov-cni) `[2026-12]` - SR-IOV CNI plugin works with SR-IOV device plugin for VF allocation for a container.
 - [DANM](https://github.com/danm-cni/danm) `[2026-12]` - Telco-grade network management in a Kubernetes cluster. Started at Nokia, now maintained in the danm-cni organization.
 - ⚠️ [SNAPS-kubernetes](https://github.com/cablelabs/snaps-kubernetes) `[2021-12]` - Kubernetes deployment to be used on SNAPS booted machine from Cablelabs.
@@ -1873,7 +1908,7 @@ Fixed networks: broadband access (BNG, PON, DSL, DOCSIS), CPE management, PSTN/I
 - [free5gc-helm](https://github.com/free5gc/free5gc-helm) `[2026-12]` - Official Helm charts for deploying free5GC on Kubernetes.
 - [open5gs-operator](https://github.com/Gradiant/open5gs-operator) `[2026-11]` - Kubernetes operator for deploying and managing Open5GS. From Gradiant.
 - [Project Sylva](https://gitlab.com/sylva-projects/sylva) `[2026-12]` - Production-grade Telco Cloud Stack under Linux Foundation Europe. Common cloud software framework for VNF/CNF, backed by Orange, Deutsche Telekom, Vodafone, Telefonica. Hosted on **GitLab**.
-- [aether-cni](https://github.com/omec-project/aether-cni) `[2026-11]` - Container image bundling the Kubernetes CNI plugins used in Aether SD-Core, tuned specifically for UPF in DPDK mode.
+- [aether-cni](https://github.com/omec-project/aether-cni) `[2026-12]` - Container image bundling the Kubernetes CNI plugins used in Aether SD-Core, tuned specifically for UPF in DPDK mode.
 - [OAI Helm Chart Catalog](https://gitlab.eurecom.fr/oai/orchestration/charts) `[2026-10]` - Official Helm chart catalog for deploying OAI 5G Core and RAN network functions on Kubernetes. Hosted on **GitLab (Eurecom)**.
 
 
@@ -1954,6 +1989,7 @@ Fixed networks: broadband access (BNG, PON, DSL, DOCSIS), CPE management, PSTN/I
 - [open5gs-lbo-hr-5g-roaming](https://github.com/infinitydon/open5gs-lbo-hr-5g-roaming) `[2025-08]` - Cloud-native 5G roaming lab on Kubernetes with Open5GS, PacketRusher, cert-manager and OpenBao, covering LBO and Home Routed modes.
 - [6G-Testbed](https://github.com/5G-MAG/6G-Testbed) `[2026-12]` - Framework for analyzing AI and LLM service traffic patterns over 5G and future 6G testbeds. From 5G-MAG.
 - [gsm-cell-testing](https://codeberg.org/Phosh/gsm-cell-testing) - GSM cell setup for testing mobile broadband on Linux phones, from the Phosh project. Hosted on **Codeberg**.
+- [fru-lab](https://github.com/free-ran-ue/fru-lab) `[2026-12]` - Browser-driven Go/React lab orchestrator that deploys and monitors a free5GC core and free-ran-ue gNB/UE containers on Docker.
 
 ### Remote control
 
@@ -2095,7 +2131,7 @@ See also: [specpilot](#learning-resources) (AI-powered 3GPP spec assistant), [3g
 - [sionna-neural-ofdm-channel-estimation](https://github.com/s6ii5vii/sionna-neural-ofdm-channel-estimation) `[2026-11]` - Deep learning OFDM wireless channel estimation pipeline implemented using NVIDIA Sionna and TensorFlow.
 - [spectrogram-segmentation](https://github.com/qoherent/spectrogram-segmentation) `[2026-05]` - Deep learning for 5G NR and LTE signal detection and identification in spectrograms.
 - [AI-RAN-on-NPU](https://github.com/refresh3939/AI-RAN-on-NPU) `[2026-04]` - OFDM baseband transceiver on a Huawei Ascend 310B1 NPU.
-- [ai-phy-neural-receiver-benchmark](https://github.com/obiedeh/ai-phy-neural-receiver-benchmark) `[2026-11]` - Compares DeepRx-style neural receivers with LS+LMMSE receivers on a Sionna 5G NR link.
+- [ai-phy-neural-receiver-benchmark](https://github.com/obiedeh/ai-phy-neural-receiver-benchmark) `[2026-12]` - Compares DeepRx-style neural receivers with LS+LMMSE receivers on a Sionna 5G NR link.
 
 ### O-RAN AI/ML
 
@@ -2130,7 +2166,7 @@ See also: [specpilot](#learning-resources) (AI-powered 3GPP spec assistant), [3g
 - [RFRL Gym](https://github.com/vtnsi/rfrl-gym) `[2025-02]` - RL training environment for wireless communications: dynamic spectrum access, jamming scenarios.
 - [ns3sionna](https://github.com/tkn-tub/ns3sionna) `[2025-12]` - ns-3 module bringing realistic Sionna ray-tracing channel simulation to ns-3.
 - [ns-O-RAN-ns3-mmwave](https://github.com/wineslab/ns-o-ran-ns3-mmwave) `[2025-03]` - ns-O-RAN integration with the ns-3 mmWave module providing O-RAN E2 simulation on top of mmWave 5G/NR scenarios. From WiNES Lab.
-- [ns3-iboran](https://github.com/Orange-OpenSource/ns3-iboran) `[2026-11]` - ns-3-based Open RAN simulation environment with native support for intent-based orchestration. From Orange.
+- [ns3-iboran](https://github.com/Orange-OpenSource/ns3-iboran) `[2026-12]` - ns-3-based Open RAN simulation environment with native support for intent-based orchestration. From Orange.
 - [ORCHAV](https://github.com/usnistgov/ORCHAV) `[2026-11]` - Scenario-driven orchestration and visualization workflows for Sionna RT radio propagation studies. From NIST.
 
 ### Datasets & Benchmarks
@@ -2237,7 +2273,7 @@ See also: [specpilot](#learning-resources) (AI-powered 3GPP spec assistant), [3g
 - [Android-IMSI-Catcher-Detector](https://github.com/CellularPrivacy/Android-IMSI-Catcher-Detector) `[2026-10]` - Android app to detect IMSI catchers, StingRays, and silent SMS.
 - [SentryRadio](https://github.com/fzer0x/SentryRadio) `[2026-12]` - Android forensic tool (Xposed/Magisk/KSU) to detect IMSI catchers, cell site simulators, suspicious network downgrades and silent SMS.
 - [IMSICatcherDetector (Marlin)](https://github.com/eylonK14/IMSICatcherDetector) `[2025-08]` - Detects IMSI-catchers/Stingrays via statistical analysis of identity-exposing messages, implementing the Marlin methodology from NDSS 2025 (claimed 99.9% detection rate).
-- [Tower-Hunter](https://github.com/Ringmast4r/Tower-Hunter) `[2026-11]` - Cell tower logger and anomaly detector for Linux mobile devices. Logs tower data with GPS, monitors cellular connections, and flags suspicious base stations.
+- [Tower-Hunter](https://github.com/Ringmast4r/Tower-Hunter) `[2026-12]` - Cell tower logger and anomaly detector for Linux mobile devices. Logs tower data with GPS, monitors cellular connections, and flags suspicious base stations.
 - [rayhunter-enhanced](https://github.com/drinkingc0ffee/rayhunter-enhanced-f1) `[2026-11]` - Enhanced fork of EFF Rayhunter for IMSI-catcher detection. Two active variants: [GPS correlation + advanced analysis](https://github.com/drinkingc0ffee/rayhunter-enhanced-f1) and an [Orbic hotspot build](https://github.com/drinkingc0ffee/rayhunter-enhanced-2).
 - [raypager](https://github.com/tschakram/raypager) `[2026-05]` - Rayhunter port for the GL-E750V2 (Mudi V2) travel router, integrating OpenCelliD and Blue Merle as part of a Chasing-Your-Tail counter-surveillance ecosystem.
 - [GSM-Cipher-Sensor](https://github.com/mclab-hbrs/GSM-Cipher-Sensor) `[2025-06]` - SDR-based sensor that captures GSM Cipher Mode Command messages to detect weak/absent A5 encryption (an IMSI-catcher indicator).
@@ -2247,7 +2283,7 @@ See also: [specpilot](#learning-resources) (AI-powered 3GPP spec assistant), [3g
 - [argus-db](https://github.com/kevwillow/argus-db) `[2026-11]` - Provenance-tracked database of wireless identifiers for surveillance equipment, including cell site simulators, for use by detection tooling.
 - [CASTNET](https://github.com/JulianBurns85/CASTNET) `[2026-06]` - Distributed IMSI catcher detection and trilateration network with a live map dashboard, built alongside Rayhunter.
 - [rayhunter-mudi7](https://github.com/shark-fi/rayhunter-mudi7) `[2026-07]` - EFF Rayhunter IMSI-catcher detector ported to the GL.iNet GL-E5800 (Mudi 7) as an OpenWrt package.
-- [canary](https://github.com/JulianBurns85/canary) `[2026-11]` - IMSI catcher detection utility for GrapheneOS analyzing Android CellInfo telemetry and baseband events.
+- [canary](https://github.com/JulianBurns85/canary) `[2026-12]` - IMSI catcher detection utility for GrapheneOS analyzing Android CellInfo telemetry and baseband events.
 - [argus-pager](https://github.com/tschakram/argus-pager) `[2026-04]` - Counter-surveillance and IMSI-catcher detector payload for the WiFi Pineapple Pager integrating Rayhunter.
 - [CellGuard](https://github.com/seemoo-lab/CellGuard) `[2026-10]` - iOS research app that analyzes baseband packets to detect rogue base stations. From SEEMOO Lab.
 - [radioguard](https://github.com/pushkarreddyy/radioguard) `[2026-10]` - Android service that detects IMSI catchers, 2G SMS blasters and 4G aLTEr attacks.
