@@ -692,6 +692,7 @@ For research and debugging:
 - [SDRmm](https://github.com/Newspicel/sdrmm) `[2026-12]` - Modular client-server SDR to listen, decode and record: patch radios, channels and displays, and run the server next to the antenna.
 - [LR2021-SDR](https://github.com/SAMS0N1TE/lr2021-sdr) `[2026-12]` - Raw I/Q capture on the Semtech LR2021: a LoRa chip that tunes from 100 MHz to 2.74 GHz and streams I/Q at up to 800 kSa/s over USB or Wi-Fi.
 - [FEC](https://github.com/dshekhalev/FEC) `[2026-10]` - FEC codec IP core library (BCH, Reed-Solomon, LDPC, Turbo) in SystemVerilog.
+- [vamp-mimo-gpu](https://github.com/SaloQT/vamp-mimo-gpu) `[2026-12]` - Cross-vendor zero-CUDA 5G NR GPU PHY engine in Rust and WGSL (Vulkan, Metal, DX12) with 3GPP TS 38.212 BG1/BG2 Layered QC-LDPC, Soft-Output MIMO (Slot-VAMP, Cholesky-EP, MMSE), DMRS Wiener-LMMSE channel estimation, C ABI, Sionna 2.2 wrappers, and a GNU Radio block.
 - [ZeSDR](https://github.com/ZeSDR/ZeSDR) `[2026-12]` - Replacement firmware (boot loader, Linux, radio server) for the PlutoSky R2 and AntSDR E200 (Zynq-7020 + AD9361) that streams samples over gigabit Ethernet. Gateware: [ZeSDR-gateware](https://github.com/ZeSDR/ZeSDR-gateware) (Migen/LiteX).
 
 
