@@ -797,6 +797,9 @@ For research and debugging:
 - [Ukama](https://github.com/ukama/ukama) `[2026-12]` - Open-source cellular network stack for community operators: cloud-native core, node software and management console.
 - [sparta-hss-foss](https://github.com/sipgate/sparta-hss-foss) `[2026-11]` - Base implementation of an HSS for a 4G mobile network, from sipgate.
 - [VectorCore HSS](https://github.com/vectorcore-mobile/vectorcore-hss) `[2026-12]` - HSS, PCRF, EIR, HLR, UDM, UDR and PCF for 2G/3G, LTE, 5GC and IMS.
+- [VectorCore MME](https://github.com/vectorcore-mobile/vectorcore-mme) `[2026-12]` - LTE Mobility Management Entity (MME) in Go.
+- [VectorCore SGW](https://github.com/vectorcore-mobile/vectorcore-sgw) `[2026-12]` - LTE Serving Gateway (SGW) in Go with an eBPF dataplane.
+- [VectorCore SMF/UPF](https://github.com/vectorcore-mobile/vectorcore-UPF) `[2026-12]` - Converged SMF/UPF in Go, also acting as PGW-C/PGW-U for 4G.
 
 ### 3G
 
@@ -1256,6 +1259,7 @@ For research and debugging:
 - [corasip](https://github.com/anfecoraca/corasip) `[2026-11]` - SIP softphone for Linux built on Qt 6 and PJSIP, with TLS and SRTP.
 - [NovaDialer](https://github.com/noizemind/NovaDialer) `[2026-12]` - Android dialer that places calls over the SIM (GSM/VoLTE) or a SIP VoIP account.
 - [SipLink](https://github.com/tom231efa/siplink-android) `[2026-12]` - Android SIP softphone for IP PBX deployments with a self-hosted Go management platform for central provisioning.
+- [VectorCore IMS](https://github.com/vectorcore-mobile/vectorcore-IMS) `[2026-12]` - IMS core in Go (P/I/S/E-CSCF, IBCF, BGCF, LRF) for VoLTE, VoNR and VoWiFi, with Rx policy control and IPsec.
 ### SS7
 
 - [Restcomm SS7](https://github.com/restcomm/jss7) `[2024-06]` - Open Source Java SS7 stack that allows Java apps to communicate with legacy SS7 communications equipment.
@@ -1788,6 +1792,7 @@ Fixed networks: broadband access (BNG, PON, DSL, DOCSIS), CPE management, PSTN/I
 - [vowifi_gateway](https://github.com/pagecat/vowifi_gateway) `[2026-08]` - VoWiFi-to-SIP gateway with voice and SMS support, needing only a Linux server and a PC/SC card reader.
 - [shannon-ims](https://github.com/deeeeeeeeap/shannon-ims) `[2026-11]` - Go-based SWu/IMS stack for cellular modems with VoWiFi registration and IMS-AKA.
 - [vectorcore-ePDG](https://github.com/vectorcore-mobile/vectorcore-ePDG) `[2026-12]` - Full ePDG implementation in Go for VoWiFi calling with an eBPF GTP-U dataplane.
+- [VectorCore AAA](https://github.com/vectorcore-mobile/vectorcore-aaa) `[2026-12]` - 3GPP AAA server in Erlang for non-3GPP access (SWm, SWx, STa, S6b), used with vectorcore-ePDG.
 - [ims-go](https://github.com/damonto/ims-go) `[2026-12]` - Go implementation of the VoWiFi and VoLTE client side.
 
 
