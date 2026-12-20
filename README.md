@@ -690,6 +690,7 @@ For research and debugging:
 - [5g-ldpc](https://github.com/xiaoshaoning/5g-ldpc) `[2026-08]` - 5G NR LDPC encoder and decoder.
 - [SoapySDR](https://github.com/pothosware/SoapySDR) `[2026-12]` - Vendor and platform neutral SDR support library: one C/C++/Python API for USRP, LimeSDR, HackRF, RTL-SDR and other devices through driver modules.
 - [ESP-SDR](https://github.com/ESPARGOS/esp-sdr) `[2026-11]` - Raw I/Q capture from the undocumented ESP32 radio makes the chip a low-duty-cycle SDR. Web UI: [esp-web-sdr](https://github.com/ESPARGOS/esp-web-sdr); Zephyr port: [esp-sdr-zephyr](https://github.com/cyber-murmel/esp-sdr-zephyr); single-board transceiver: [esp32-sdr-trx](https://github.com/jochenhammes/esp32-sdr-trx).
+- [ESPsoup firmware](https://github.com/pit711/espsoup-firmware) `[2026-10]` - Receive-only ESP-SDR fork for the ESP32-C5 (2.4 and 5 GHz) with continuous I/Q capture and on-chip demodulation. Used by the free, closed-source [ESPsoup](https://espsoup.com/) scanner app, which detects LTE/5G cells.
 - [SDRmm](https://github.com/Newspicel/sdrmm) `[2026-12]` - Modular client-server SDR to listen, decode and record: patch radios, channels and displays, and run the server next to the antenna.
 - [LR2021-SDR](https://github.com/SAMS0N1TE/lr2021-sdr) `[2026-12]` - Raw I/Q capture on the Semtech LR2021: a LoRa chip that tunes from 100 MHz to 2.74 GHz and streams I/Q at up to 800 kSa/s over USB or Wi-Fi.
 - [FEC](https://github.com/dshekhalev/FEC) `[2026-10]` - FEC codec IP core library (BCH, Reed-Solomon, LDPC, Turbo) in SystemVerilog.
