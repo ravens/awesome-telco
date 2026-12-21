@@ -670,7 +670,6 @@ For research and debugging:
 - [HackRF](https://github.com/greatscottgadgets/hackrf) `[2026-12]` - Open hardware SDR platform (1 MHz to 6 GHz) with host software and firmware. From Great Scott Gadgets.
 - [FutureSDR](https://github.com/FutureSDR/FutureSDR) `[2026-10]` - Async SDR runtime in Rust for heterogeneous architectures, with CPU, GPU, FPGA and WebAssembly targets.
 - [IQEngine](https://github.com/IQEngine/IQEngine) `[2026-07]` - Web-based SDR toolkit to analyze, process and share RF recordings in SigMF format.
-- [nr-prb-interference-visualizer](https://github.com/tsebai/nr-prb-interference-visualizer) `[2026-12]` - Browser-local analyzer for 4G LTE and 5G NR per-PRB uplink noise and interference counters (25 to 273 PRBs) with heatmap and spectral profile views.
 - [LiteX-M2SDR](https://github.com/enjoy-digital/litex_m2sdr) `[2026-12]` - Open gateware and software for an M.2 SDR board based on LiteX and the AD9361.
 - [5g-nr-pusch](https://github.com/gc1905/5g-nr-pusch) `[2025-11]` - MATLAB transmitter and receiver chain of the 5G NR PUSCH as defined by 3GPP.
 - [OpenISAC](https://github.com/zhouzhiwen2000/OpenISAC) `[2026-12]` - Open platform for real-time OFDM integrated sensing and communication (ISAC) experiments on SDR.
@@ -1679,6 +1678,7 @@ Fixed networks: broadband access (BNG, PON, DSL, DOCSIS), CPE management, PSTN/I
 - [meshscan-zero](https://github.com/mfiumara/meshscan-zero) `[2026-11]` - Receive-only LoRa scanner and web dashboard for M5Stack CardputerZero decoding MeshCore, Meshtastic and raw LoRa.
 - [Chirptenna](https://github.com/sqtactical/chirptenna) `[2026-12]` - Printed PCB antenna generator for LoRa/Meshtastic and 2.4 GHz with openEMS simulation, KiCad/Gerber export and NanoVNA workflow.
 - ⚠️ [~~Meshtastic-Zephyr~~](https://github.com/sslange/Meshtastic-Zephyr) `[2026-12]` - Zephyr-native implementation of the Meshtastic firmware.
+- [meshtastic-zephyr](https://github.com/kartben/meshtastic-zephyr) `[2026-11]` - Zephyr-native Meshtastic stack for Zephyr-supported boards with a LoRa transceiver.
 - [MeshThing](https://github.com/JackT2K/MeshThing) `[2026-12]` - Turns a Spotify Car Thing into a touchscreen Meshtastic client over Bluetooth LE.
 - [MeSTalk](https://github.com/the-louie/MeSTalk) `[2026-12]` - MeshCore chat client for the Atari Mega STE, with a stock MeshCore radio on the serial port.
 - [OxiMesh](https://github.com/derpyspike/oximesh) `[2026-12]` - `no_std` Rust firmware for ESP32-S3 and nRF52840 LoRa nodes that speaks Meshtastic, MeshCore and Reticulum RNode on one radio.
