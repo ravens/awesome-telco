@@ -699,7 +699,7 @@ For research and debugging:
 
 ### SDR on ESP32
 
-Projects that use the ESP32 Wi-Fi radio as an SDR, or that run an external SDR from an ESP32. For LTE and 5G on the same radio, see NoModem and newmodem in [User Equipment](#user-equipment) and ChipCell in [4G](#4g-1).
+Projects that use the ESP32 Wi-Fi radio as an SDR, or that run an external SDR from an ESP32. For LTE and 5G on the same radio, see NoModem and newmodem in [User Equipment](#user-equipment) and ChipCell in [Radio Access Network](#radio-access-network).
 
 - [ESP-SDR](https://github.com/ESPARGOS/esp-sdr) `[2026-11]` - Raw I/Q capture from the undocumented ESP32 radio makes the chip a low-duty-cycle SDR. Web UI: [esp-web-sdr](https://github.com/ESPARGOS/esp-web-sdr); Zephyr port: [esp-sdr-zephyr](https://github.com/cyber-murmel/esp-sdr-zephyr); SoapySDR driver: [SoapyESPSDR](https://github.com/ESPARGOS/SoapyESPSDR); SpyServer and rtl_tcp bridge: [esp-sdr-bridge](https://github.com/z2labs/esp-sdr-bridge).
 - [eSpDR](https://github.com/h0m3us3r/eSpDR) `[2026-10]` - Streams raw I/Q from an ESP32-S3 radio to a Linux host at 80 Msps, through an FPGA board and USB 3.
