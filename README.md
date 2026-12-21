@@ -1215,6 +1215,7 @@ For research and debugging:
 - [osips-ui](https://github.com/gostkov/osips-ui) `[2026-11]` - Web GUI for OpenSIPS.
 - [RustSIPPhone](https://github.com/DjTim0n/RustSIPPhone) `[2026-11]` - Desktop SIP softphone in Rust with UDP/TCP/TLS/WS transports, G.711 audio, hold and transfer.
 - [sngrep](https://github.com/irontec/sngrep) `[2026-12]` - Terminal (ncurses) tool that shows SIP message flows as call ladders, live or from PCAP files.
+- [LiveKit](https://github.com/livekit/livekit) `[2026-12]` - Open-source WebRTC SFU and realtime media server for voice, video and data, with SIP integration for telephony.
 - [Janus](https://github.com/meetecho/janus-gateway) `[2026-12]` - General-purpose WebRTC server with plugins for SIP gateway, video room, streaming and recording.
 - [Twinkle](https://github.com/LubosD/twinkle) `[2026-11]` - Qt SIP softphone for Linux with presence, instant messaging and ZRTP encryption.
 - [JsSIP](https://github.com/versatica/JsSIP) `[2026-12]` - JavaScript SIP library for browsers and Node.js. Uses SIP over WebSocket and WebRTC media.
