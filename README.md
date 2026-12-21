@@ -258,6 +258,8 @@ For research and debugging:
 
 ### SIM Emulation & Virtualization
 
+See also: [VoLTE/VoWiFi & Carrier Privileges](#voltevowifi--carrier-privileges).
+
 - [swSIM](https://github.com/tomasz-lisowski/swsim) `[2026-11]` - A software-only SIM card.
 - [swICC](https://github.com/tomasz-lisowski/swicc) `[2026-11]` - Framework for creating smart cards (ICC-based cards with contacts).
 - [vsmartcard](https://github.com/frankmorgner/vsmartcard) `[2026-12]` - Umbrella project for emulation of smart card readers or smart cards.
@@ -312,6 +314,8 @@ For research and debugging:
 ## User Equipment
 
 ### 4G
+
+See also: [SDR on ESP32](#sdr-on-esp32).
 
 - [srsUE](https://github.com/srslte/srslte) `[2026-12]` - UE 4G modem part of the srsLTE project.
 - [srsUE PR external NAS](https://github.com/srsLTE/srsLTE/pull/474) `[2026-12]` - a PR for srsLTE for external NAS message injection.
@@ -629,6 +633,9 @@ For research and debugging:
 - [osmocom-analog-libraries](https://gitea.osmocom.org/cellular-infrastructure/osmocom-analog-libraries) - Various libraries developed in the context of osmocom-analog; mostly related to SDR and analog modulation/DSP/DTMF/telephony, audio processing etc. Hosted on **Osmocom Gitea**.
 
 ### PHY
+
+See also: [SDR on ESP32](#sdr-on-esp32), [AI for Physical Layer & RF](#ai-for-physical-layer--rf).
+
 - [osmo-adsb-gen](https://gitea.osmocom.org/sdr/osmo-adsb-gen) - Osmcoom ADS-B test signal generator. Hosted on **Osmocom Gitea**.
 - [libosmo-dsp](https://gitea.osmocom.org/sdr/libosmo-dsp) - A library with SDR DSP primitives. Hosted on **Osmocom Gitea**.
 - [sdrangelove](https://gitea.osmocom.org/sdr/sdrangelove) - SDR GUI supporting various input hardware. Hosted on **Osmocom Gitea**.
@@ -1514,6 +1521,9 @@ Fixed networks: broadband access (BNG, PON, DSL, DOCSIS), CPE management, PSTN/I
 - [minitel-ef9345-testsuite](https://github.com/fabio-d/minitel-ef9345-testsuite) `[2026-09]` - Test suite for the EF9345/TS9347 Minitel video chip emulation in MAME.
 
 ## Satellite Communication
+
+See also: [SDR on ESP32](#sdr-on-esp32) (amateur TV transmitters).
+
 - [Hughes_OneWeb_Monitor](https://github.com/nickvsnetworking/Hughes_OneWeb_Monitor) `[2025-04]` - Hughes OneWeb Terminal Prometheus Exporter
 - [SatNOGS](https://gitlab.com/librespacefoundation/satnogs) - Open Source Global Satellite Ground Station Network focused on LEO satellites, from the Libre Space Foundation. Hosted on **GitLab**.
 - [gr-leo](https://gitlab.com/librespacefoundation/gr-leo) `[2026-09]` - GNU Radio Out-of-Tree module simulating the telecommunication channel between orbiting satellites and ground stations, from Libre Space Foundation / ESA SDR Makerspace. Hosted on **GitLab**.
@@ -1700,6 +1710,8 @@ Fixed networks: broadband access (BNG, PON, DSL, DOCSIS), CPE management, PSTN/I
 
 ## Wi-Fi
 
+See also: [SDR on ESP32](#sdr-on-esp32).
+
 - [openwifi](https://github.com/open-sdr/openwifi) `[2026-11]` - Open-source IEEE 802.11 Wi-Fi baseband on SDR (Xilinx Zynq + AD9361): Linux mac80211 driver and software. The FPGA design is in [openwifi-hw](https://github.com/open-sdr/openwifi-hw).
 - [TIP OpenWiFi](https://github.com/Telecominfraproject/wlan-ap) `[2026-12]` - Telecom Infra Project's open, disaggregated Wi-Fi access point firmware, based on OpenWrt. Managed by the cloud controller [uCentral gateway](https://github.com/Telecominfraproject/wlan-cloud-ucentralgw).
 - [hostapd](https://w1.fi/hostapd/) - User-space daemon for Wi-Fi access points and authentication servers: WPA2/WPA3, IEEE 802.1X/EAP and RADIUS.
@@ -1820,6 +1832,8 @@ Fixed networks: broadband access (BNG, PON, DSL, DOCSIS), CPE management, PSTN/I
 
 ### VoWiFi/VoLTE
 
+See also: [SBC, IMS](#sbc-ims).
+
 - [SWu-IKEv2](https://github.com/fasferraz/SWu-IKEv2) `[2026-04]` - SWu client emulator in Python that establishes an IKEv2/IPSec tunnel with an ePDG, implementing both control plane (IKEv2) and user plane (IPSec).
 - [osmo-epdg](https://gitea.osmocom.org/erlang/osmo-epdg) - Implement an ePDG with an embedded AAA server. osmo-ePDG also requires a modified [strongswan-epdg](https://gitea.osmocom.org/ims-volte-vowifi/strongswan-epdg). Hosted on **Osmocom Gitea**.
 - [ims-client](https://gitea.osmocom.org/septs/ims-client) - IMS client with SWu (VoWiFi) protocol in PHP. Hosted on **Osmocom Gitea**.
@@ -1857,6 +1871,8 @@ Fixed networks: broadband access (BNG, PON, DSL, DOCSIS), CPE management, PSTN/I
 - [VectorCore DRA](https://github.com/vectorcore-mobile/vectorcore-dra) `[2026-08]` - Diameter Routing Agent (DRA) for LTE networks.
 
 ### SS7/SIGTRAN
+
+See also: [SS7](#ss7) in Interconnect.
 
 - [go-m3ua](https://github.com/wmnsk/go-m3ua) `[2026-12]` - Package m3ua provides easy and painless handling of M3UA protocol in pure Golang.
 - [go-sccp](https://github.com/wmnsk/go-sccp) `[2026-12]` - Package sccp provides simple and painless handling of SCCP(Signaling Connection Control Part) in SS7/SIGTRAN stack, implemented in the Go Programming Language.
@@ -2311,6 +2327,8 @@ See also: [specpilot](#learning-resources) (AI-powered 3GPP spec assistant), [3g
 - [SIP2Shell](https://github.com/DeathShotXD/SIP2Shell) `[2026-11]` - Exploit, scanner and vulnerable/patched Docker lab for a FreeSWITCH remote command execution through a SIP MESSAGE.
 
 ### IMSI Catcher Detection
+
+See also: [Diagnostics, Monitor mode](#diagnostics-monitor-mode).
 
 - ⚠️ [CrocodileHunter](https://github.com/EFForg/crocodilehunter) `[2023-02]` - Crocodile Hunter is a tool to hunt fake eNodeBs, also known commonly as hailstorm, stingray, cell site simulators, or IMSI catchers. It works by listening for broadcast messages from all of the 4G stations in the area, inferring their location, and looking for unusual activity. From the EFF.
 - [Rayhunter](https://github.com/EFForg/rayhunter) `[2026-12]` - Rust tool to detect cell site simulators (IMSI catchers) on an Orbic mobile hotspot, from the EFF.
