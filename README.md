@@ -118,7 +118,7 @@ For research and debugging:
 
 - [SIM Cards](#sim-cards) - USIM, eSIM, SIM programming and management
 - [User Equipment](#user-equipment) - Phones, modems, UE simulators
-- [Radio Access Network](#radio-access-network) - 2G/3G/4G/5G base stations
+- [Radio Access Network](#radio-access-network) - 2G/3G/4G/5G base stations, PHY and SDR on ESP32
 - [Core Network](#core-network) - EPC, 5GC, MME, AMF, UPF, etc.
 - [Interconnect](#interconnect) - IMS, SBC, SS7, Diameter
 - [Wireline & Fixed Access](#wireline--fixed-access) - BNG, PON, DSL, DOCSIS, TR-069, PSTN/ISDN, Minitel
@@ -501,6 +501,7 @@ For research and debugging:
 - ⚠️ [Cisco 4G nFAPI](https://github.com/cisco/open-nFAPI) `[2018-08]` - Open-nFAPI is implementation of the Small Cell Forum's network functional API or nFAPI for short. nFAPI defines a network protocol that is used to connect a Physical Network Function (PNF) running LTE Layer 1 to a Virtual Network Function (VNF) running LTE layer 2 and above.
 - [eNB s1 emulator](https://github.com/fasferraz/eNB) `[2026-01]` - This is an eNB emulator application done in python3 to interact with MME (S1AP) and SGW (S1-U). This application can be used to perform and simulate several EMM and ESM procedures, including user plane traffic. This application was tested with real MMEs (lab environment).
 - [radisys_lte_enb_for_qualcomm_fsm9955](https://github.com/laf0rge/radisys_lte_enb_for_qualcomm_fsm9955) `[2021-06]` - Radisys Open Source code for a LTE eNB on Qualcomm FSM9955
+- [ChipCell](https://github.com/whstudio123/ChipCell) `[2026-12]` - LTE base station on a single ESP32-S31: it authenticates a test SIM and serves a web page to a phone. For shielded labs only.
 
 ### 3G
 
@@ -677,7 +678,6 @@ For research and debugging:
 - [AFDM-USRP-Demos](https://github.com/eric-hs-rou/AFDM-USRP-Demos) `[2026-08]` - Over-the-air USRP implementation of AFDM (affine frequency division multiplexing), a 6G waveform candidate.
 - [SDR++](https://github.com/AlexandreRouma/SDRPlusPlus) `[2026-12]` - Cross-platform SDR receiver for RTL-SDR, HackRF, Airspy, LimeSDR, USRP and more, with a plugin system.
 - [OnAir](https://github.com/adswill/OnAir) `[2026-12]` - SDR receiver for macOS, Windows and Linux: digital TV (DVB-T/T2, ATSC, ISDB-T, DTMB), DAB and HF digital modes.
-- [OrcSDR](https://github.com/hardcoreerik/OrcSDR) `[2026-12]` - Portable touchscreen SDR for the M5Stack Tab5 with RTL-SDR dongles: spectrum, waterfall, FM/AM, shortwave and ADS-B.
 - [openwrt-one-sdr](https://github.com/alphafox02/openwrt-one-sdr) `[2026-10]` - Wideband IQ capture on the OpenWrt One Wi-Fi radio (MediaTek MT7981): 40 MSps 14-bit VITA 49 over 2.5 GbE.
 - [inspectrum](https://github.com/miek/inspectrum) `[2025-12]` - Offline radio signal analyser for recorded IQ files. Helps to find symbol rates and decode bits.
 - [SigDigger](https://github.com/BatchDrake/SigDigger) `[2026-02]` - Qt digital signal analyzer for SDR captures, built on the Suscan and Sigutils libraries.
@@ -685,20 +685,33 @@ For research and debugging:
 - [AFF3CT](https://github.com/aff3ct/aff3ct) `[2026-12]` - Fast FEC simulator and library (LDPC, polar, turbo codes) for SDR and digital communications.
 - [5G-NR-LDPC-CPP](https://github.com/just1nGH/5G-NR-LDPC-CPP) `[2025-11]` - C++ implementation of 5G NR LDPC encoding and decoding.
 - Additional sdr sub-projects: [gr-osmosdr](https://gitea.osmocom.org/sdr/gr-osmosdr), [gr-iqbal](https://gitea.osmocom.org/sdr/gr-iqbal), [gr-gsm](https://gitea.osmocom.org/sdr/gr-gsm), [airprobe](https://gitea.osmocom.org/sdr/airprobe), [ais-tx](https://gitea.osmocom.org/sdr/ais-tx), [libusrp](https://gitea.osmocom.org/sdr/libusrp)
-- [s31-sdr](https://github.com/alphafox02/s31-sdr) `[2026-10]` - SDR firmware for the ESP32-S31 that streams 10-bit I/Q as VITA-49 over Gigabit Ethernet. SoapySDR driver: [SoapyVITA49](https://github.com/alphafox02/SoapyVITA49).
 - [D325f-SDR](https://github.com/loganzarov-alt/D325f-SDR) `[2026-11]` - Experimental SDR that uses the cellular modem of an LG D325 phone for IQ capture.
 - [PySpecSDR](https://github.com/xqtr/PySpecSDR) `[2026-05]` - Text-mode Python SDR spectrum analyzer and signal processor.
 - [retrogram-plutosdr](https://github.com/r4d10n/retrogram-plutosdr) `[2025-10]` - Wideband spectrum analyzer for PlutoSDR in the terminal, with ASCII art.
 - [5g-ldpc](https://github.com/xiaoshaoning/5g-ldpc) `[2026-08]` - 5G NR LDPC encoder and decoder.
 - [SoapySDR](https://github.com/pothosware/SoapySDR) `[2026-12]` - Vendor and platform neutral SDR support library: one C/C++/Python API for USRP, LimeSDR, HackRF, RTL-SDR and other devices through driver modules.
-- [ESP-SDR](https://github.com/ESPARGOS/esp-sdr) `[2026-11]` - Raw I/Q capture from the undocumented ESP32 radio makes the chip a low-duty-cycle SDR. Web UI: [esp-web-sdr](https://github.com/ESPARGOS/esp-web-sdr); Zephyr port: [esp-sdr-zephyr](https://github.com/cyber-murmel/esp-sdr-zephyr); single-board transceiver: [esp32-sdr-trx](https://github.com/jochenhammes/esp32-sdr-trx).
-- [ESPsoup firmware](https://github.com/pit711/espsoup-firmware) `[2026-10]` - Receive-only ESP-SDR fork for the ESP32-C5 (2.4 and 5 GHz) with continuous I/Q capture and on-chip demodulation.
 - [SDRmm](https://github.com/Newspicel/sdrmm) `[2026-12]` - Modular client-server SDR to listen, decode and record: patch radios, channels and displays, and run the server next to the antenna.
 - [LR2021-SDR](https://github.com/SAMS0N1TE/lr2021-sdr) `[2026-12]` - Raw I/Q capture on the Semtech LR2021: a LoRa chip that tunes from 100 MHz to 2.74 GHz and streams I/Q at up to 800 kSa/s over USB or Wi-Fi.
 - [FEC](https://github.com/dshekhalev/FEC) `[2026-10]` - FEC codec IP core library (BCH, Reed-Solomon, LDPC, Turbo) in SystemVerilog.
 - [vamp-mimo-gpu](https://github.com/SaloQT/vamp-mimo-gpu) `[2026-12]` - Cross-vendor zero-CUDA 5G NR GPU PHY engine in Rust and WGSL (Vulkan, Metal, DX12) with 3GPP TS 38.212 BG1/BG2 Layered QC-LDPC, Soft-Output MIMO (Slot-VAMP, Cholesky-EP, MMSE), DMRS Wiener-LMMSE channel estimation, C ABI, Sionna 2.2 wrappers, and a GNU Radio block.
 - [ZeSDR](https://github.com/ZeSDR/ZeSDR) `[2026-12]` - Replacement firmware (boot loader, Linux, radio server) for the PlutoSky R2 and AntSDR E200 (Zynq-7020 + AD9361) that streams samples over gigabit Ethernet. Gateware: [ZeSDR-gateware](https://github.com/ZeSDR/ZeSDR-gateware) (Migen/LiteX).
 
+
+### SDR on ESP32
+
+Projects that use the ESP32 Wi-Fi radio as an SDR, or that run an external SDR from an ESP32. For LTE and 5G on the same radio, see NoModem and newmodem in [User Equipment](#user-equipment) and ChipCell in [Radio Access Network](#radio-access-network).
+
+- [ESP-SDR](https://github.com/ESPARGOS/esp-sdr) `[2026-11]` - Raw I/Q capture from the undocumented ESP32 radio makes the chip a low-duty-cycle SDR. Web UI: [esp-web-sdr](https://github.com/ESPARGOS/esp-web-sdr); Zephyr port: [esp-sdr-zephyr](https://github.com/cyber-murmel/esp-sdr-zephyr); SoapySDR driver: [SoapyESPSDR](https://github.com/ESPARGOS/SoapyESPSDR); SpyServer and rtl_tcp bridge: [esp-sdr-bridge](https://github.com/z2labs/esp-sdr-bridge).
+- [eSpDR](https://github.com/h0m3us3r/eSpDR) `[2026-10]` - Streams raw I/Q from an ESP32-S3 radio to a Linux host at 80 Msps, through an FPGA board and USB 3.
+- [s31-sdr](https://github.com/alphafox02/s31-sdr) `[2026-10]` - SDR firmware for the ESP32-S31 that streams 10-bit I/Q as VITA-49 over Gigabit Ethernet. SoapySDR driver: [SoapyVITA49](https://github.com/alphafox02/SoapyVITA49).
+- [ESPsoup firmware](https://github.com/pit711/espsoup-firmware) `[2026-10]` - Receive-only ESP-SDR fork for the ESP32-C5 (2.4 and 5 GHz) with continuous I/Q capture and on-chip demodulation.
+- [esp32-iq-tx](https://github.com/whstudio123/esp32-iq-tx) `[2026-10]` - Transmits arbitrary I/Q samples from SRAM on the ESP32-S3 and ESP32-S31. Includes QPSK and 16QAM OFDM waveforms, and spectrum and constellation tools for the ANTSDR E310.
+- [esp32-sdr-trx](https://github.com/jochenhammes/esp32-sdr-trx) `[2026-10]` - Single-board ESP32-S3 transceiver: rtl_tcp receiver, and FM, SSB and RTTY transmitter for the 13 cm amateur band. Stand-alone version with front panel: [ESP32-RTX-SA](https://github.com/barisdinc/ESP32-RTX-SA).
+- [ESP32-DATV](https://github.com/SP8ESA/ESP32-DATV) `[2026-10]` - DVB-S and DVB-S2 amateur TV transmitter for the 13 cm band on a bare ESP32-C3. Fork that works without a PC: [ESP32-DATV-SA](https://github.com/barisdinc/ESP32-DATV-SA).
+- [ESP32-C5 DATV Beacon](https://github.com/Photoluis/ESP32-C5_13-6CM_pdx-datv-beacon) `[2026-11]` - Dual-band DVB-S2 DATV beacon (13 cm and 6 cm) on an ESP32-C5 using the Wi-Fi transmitter as an I/Q modulator.
+- [widscan58](https://github.com/CapnBry/widscan58) `[2026-12]` - ESP-SDR scanner for FPV video transmitter channels.
+- [esp-rtl-sdr](https://github.com/hardcoreerik/esp-rtl-sdr) `[2026-12]` - ESP-IDF USB host driver for RTL2832U receivers on the ESP32-P4.
+- [OrcSDR](https://github.com/hardcoreerik/OrcSDR) `[2026-12]` - Portable touchscreen SDR for the M5Stack Tab5 with RTL-SDR dongles: spectrum, waterfall, FM/AM, shortwave and ADS-B.
 
 ## Core Network
 
@@ -1550,7 +1563,6 @@ Fixed networks: broadband access (BNG, PON, DSL, DOCSIS), CPE management, PSTN/I
 - [Dishylink](https://github.com/DaveyHert/Dishylink) `[2026-12]` - Desktop and browser app for macOS and Windows that monitors the performance and health of a Starlink dish.
 - [Raspberry-Downlink](https://github.com/holifo/raspberry-downlink) `[2026-12]` - METEOR-M2 LRPT ground station for Raspberry Pi with live SatDump decoding, a satellite map and a web panel.
 - [thaumas](https://github.com/alphafox02/thaumas) `[2026-12]` - FPGA and ARM firmware that turns a Pluto-class SDR into a stand-alone Iridium receiver for SBD and ACARS messages.
-- [ESP32-C5 DATV Beacon](https://github.com/Photoluis/ESP32-C5_13-6CM_pdx-datv-beacon) `[2026-11]` - Dual-band DVB-S2 DATV beacon (13 cm and 6 cm) on an ESP32-C5 using the Wi-Fi transmitter as an I/Q modulator.
 - [DATVision](https://github.com/HB9IIU/DATVision) `[2026-11]` - DVB-S and DVB-S2 receiver for RTL-SDR and ADALM-Pluto targeting QO-100 and terrestrial ATV, with spectrum view, video decoding and LAN streaming.
 
 ## LPWAN / LoRaWAN
