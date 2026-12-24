@@ -381,7 +381,6 @@ See also: [SDR on ESP32](#sdr-on-esp32).
 - [quectel-rgmii-toolkit](https://github.com/iamromulan/quectel-rgmii-toolkit) `[2026-12]` - Toolkit for the application processor of Quectel RM5xx 5G modules: AT command access, web UI and package management.
 - [sprd-vcom-driver](https://github.com/mohyfahim/sprd-vcom-driver) `[2026-08]` - Linux USB serial driver for UNISOC/SPRD LTE dongles (1782:000c) that gives AT command access.
 - [modem](https://github.com/warthog618/modem) `[2026-06]` - Go driver for AT-based modems, with GSM SMS send and receive support.
-- [CellDock](https://github.com/celldock/celldock-for-mac) `[2026-11]` - macOS app that uses a USB cellular module for data, SMS and calls on a Mac.
 - [ransack](https://github.com/alphafox02/ransack) `[2026-08]` - Passive multi-RAT cellular survey platform (GSM, LTE, 5G NR, NB-IoT, Qualcomm modem) into one SQLite database, with a REST API.
 - [aristoteles](https://github.com/seemoo-lab/aristoteles) `[2026-09]` - Wireshark dissector for the Apple Remote Invocation (ARI) protocol between Intel basebands and the iOS CommCenter.
 - [quectel-5g-tools](https://github.com/vjt/quectel-5g-tools) `[2026-12]` - Parser and monitor for cell information from Quectel 5G modems.
