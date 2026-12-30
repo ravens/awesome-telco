@@ -916,6 +916,7 @@ Projects that use the ESP32 Wi-Fi radio as an SDR, or that run an external SDR f
 - [LibreNMS](https://github.com/librenms/librenms) `[2026-12]` - Community-based network monitoring system with SNMP auto-discovery and alerting.
 - [FlowKit](https://github.com/Flowminder/FlowKit) `[2026-09]` - CDR analytics toolkit from Flowminder. Produces mobility and population indicators from operator data.
 - [OpenLI](https://github.com/OpenLI-NZ/openli) `[2026-12]` - ETSI-compliant lawful intercept software for IP and VoIP traffic.
+- [x2x3PduDissector](https://github.com/hyavari/x2x3PduDissector) `[2026-12]` - Wireshark Lua dissector for the X2/X3 lawful interception PDU format (ETSI TS 103 221-2).
 - [radius-rs](https://github.com/moznion/radius-rs) `[2026-07]` - Async RADIUS server and client library for Rust.
 - ⚠️ [keycloak-radius-plugin](https://github.com/vzakharchenko/keycloak-radius-plugin) `[2026-11]` - Runs a RADIUS server inside Keycloak SSO.
 - [aaa4j-radius](https://github.com/aaa4j/aaa4j-radius) `[2026-08]` - Java library to build RADIUS clients and servers.
@@ -1544,6 +1545,8 @@ See also: [SDR on ESP32](#sdr-on-esp32) (amateur TV transmitters).
 - [sdr-o-ran-platform](https://github.com/thc1006/sdr-o-ran-platform) `[2026-04]` - SDR + cloud-native O-RAN research platform for satellite NTN with AI/ML (DRL) optimization and quantum-safe (NIST PQC) cryptography.
 - [gr-iridium](https://github.com/muccc/gr-iridium) `[2026-12]` - GNU Radio Iridium burst detector and demodulator. Companion [iridium-toolkit](https://github.com/muccc/iridium-toolkit) `[2026-04]` parses the demodulated frames. From CCC Munich.
 - [inmarsat-sniffer](https://github.com/alphafox02/inmarsat-sniffer) `[2026-12]` - Standalone Inmarsat L-band decoder: STD-C EGC and Aero ACARS/ADS-C/CPDLC from a single SDR.
+- [ntn-in-a-box](https://github.com/hyavari/ntn-in-a-box) `[2026-12]` - Shapes a network path like a satellite pass (LEO windows, GEO blockages) with tc/netem, to test apps under NTN conditions.
+- [ntnkit](https://github.com/hyavari/ntnkit) `[2026-08]` - TypeScript libraries for apps on NTN links: priority queue, byte budgets and pass-aware sending.
 
 
 - [librespacefoundation/python-satellitetle](https://gitlab.com/librespacefoundation/python-satellitetle) `[2026-06]` - Fetch satellite TLEs from various online sources. Hosted on **GitLab**.
@@ -1848,6 +1851,7 @@ See also: [SBC, IMS](#sbc-ims).
 - [vectorcore-ePDG](https://github.com/vectorcore-mobile/vectorcore-ePDG) `[2026-12]` - Full ePDG implementation in Go for VoWiFi calling with an eBPF GTP-U dataplane.
 - [VectorCore AAA](https://github.com/vectorcore-mobile/vectorcore-aaa) `[2026-12]` - 3GPP AAA server in Erlang for non-3GPP access (SWm, SWx, STa, S6b), used with vectorcore-ePDG.
 - [ims-go](https://github.com/damonto/ims-go) `[2026-12]` - Go implementation of the VoWiFi and VoLTE client side.
+- [node-ikev2](https://github.com/hyavari/node-ikev2) `[2026-09]` - IKEv2 (RFC 7296) packet parser and serializer for Node.js, written in TypeScript.
 
 
 ### Diameter
